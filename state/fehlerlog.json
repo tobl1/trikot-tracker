@@ -10,9 +10,9 @@
   "quelle": "1Klopp Shop"
  },
  "1Klopp Shop|SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau": {
-  "anzahl": 383,
+  "anzahl": 384,
   "erst": "2026-11-09T08:38:30.001435+00:00",
-  "letzt": "2026-12-05T08:39:29.193648+00:00",
+  "letzt": "2026-12-05T09:39:28.608477+00:00",
   "meldung": "SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau",
   "modi": [
    "drop"
@@ -600,9 +600,9 @@
   "quelle": "Vintage Kit Co"
  },
  "Vintage Kit Co|SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C": {
-  "anzahl": 112,
+  "anzahl": 113,
   "erst": "2026-11-27T08:39:32.970418+00:00",
-  "letzt": "2026-12-05T08:39:29.193648+00:00",
+  "letzt": "2026-12-05T09:39:28.608477+00:00",
   "meldung": "SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C",
   "modi": [
    "drop"
