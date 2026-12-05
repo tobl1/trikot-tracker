@@ -1,6 +1,6 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 05.12. 06:35 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 05.12. 09:09 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
@@ -65,4 +65,3 @@ Probleme der letzten 30 Tage, zusammengefasst. Stand 05.12. 06:35 Uhr. Wird bei 
 | 10.11. 06:45 | 10.11. 06:45 | 1 | Seitenprüfung | wavememorabilia.com: 1 Seite(n) nicht prüfbar (404 ×1) | full |
 | 09.11. 06:43 | 06.11. 06:46 | 4 | Wave Memorabilia | keine Produkte erhalten (HTTP 404 ×78) | full |
 | 08.11. 06:50 | 12.10. 15:48 | 2 | App-Push | Abo erloschen und ausgetragen, in der App unter Einstellungen neu aktivieren | senden |
-| 05.11. 06:43 | 05.11. 06:43 | 1 | Seitenprüfung | classic-shirts.com: 80 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×77, Verbindung ×3) | full |
