@@ -1932,12 +1932,6 @@
  },
  "laeufe": [
   {
-   "modus": "radar",
-   "neu": 0,
-   "still": 0,
-   "zeit": "2026-11-27T11:24:43.714026+00:00"
-  },
-  {
    "modus": "drop",
    "neu": 0,
    "still": 0,
@@ -4330,17 +4324,20 @@
    "neu": 0,
    "still": 0,
    "zeit": "2026-12-05T14:39:25.725697+00:00"
+  },
+  {
+   "modus": "priority",
+   "neu": 0,
+   "still": 0,
+   "zeit": "2026-12-05T14:49:16.926132+00:00"
   }
  ],
  "last_full": "2026-12-05T05:35:53.388605+00:00",
  "last_run": {
-  "mode": "drop",
-  "time": "2026-12-05T14:39:25.725697+00:00"
+  "mode": "priority",
+  "time": "2026-12-05T14:49:16.926132+00:00"
  },
- "netzfehler": [
-  "1Klopp Shop",
-  "Vintage Kit Co"
- ],
+ "netzfehler": [],
  "platforms": {
   "https://1kloppshop.com": "shopify",
   "https://2ndseasonkits.ch": "shopify",
