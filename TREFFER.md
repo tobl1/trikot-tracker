@@ -1,6 +1,6 @@
 # Trikot-Tracker
 
-Stand: 05.12.2026 17:09 Uhr (drop), 362 aktuelle Treffer in XL/XXL
+Stand: 05.12.2026 17:39 Uhr (drop), 363 aktuelle Treffer in XL/XXL
 
 ## Thiago (4)
 
@@ -199,6 +199,12 @@ Stand: 05.12.2026 17:09 Uhr (drop), 362 aktuelle Treffer in XL/XXL
 |---|---|---|---|---|---|
 | [Hamburger SV thuisshirt 2009-2010 Ruud van Nistelrooy Maat – XXL](https://kickandrushshop.nl/hamburger-sv-thuisshirt-2009-2010-ruud-van-nistelrooy-maat-xxl/) | XXL |  | 129.90 EUR | Kick and Rush | 21.11. |
 | [Trikot - Hamburger SV - Müller - 2016/2017 - XL - Auswärts](https://trikotparadies.shop/products/trikot-hamburger-sv-2016-2017-xl-auswarts) | XL |  | 69.00 EUR | Trikotparadies | 05.10. |
+
+## Inter Away 2021/22 (1)
+
+| Trikot | Größe | Zustand | Preis | Shop | seit |
+|---|---|---|---|---|---|
+| [Inter Milan 2021/22 Away Football Shirt XXL](https://footballshirtkingdom.com/products/inter-milan-2021-away-football-shirt-xxl-7370) | XXL | Excellent | 61.95 EUR | Football Shirt Kingdom | 05.12. |
 
 ## Kimmich (17)
 
