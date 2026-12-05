@@ -268,7 +268,7 @@
   "Classic11": "2026-10-04T12:56:56.150677+00:00",
   "Cult Football": "2026-10-24T11:08:16.794989+00:00",
   "Cult Kits": "2026-12-04T20:39:37.075684+00:00",
-  "Devoetbaltempel": "2026-12-05T13:20:55.292858+00:00",
+  "Devoetbaltempel": "2026-12-05T13:51:02.055805+00:00",
   "Din Fodboldtrøje": "2026-10-04T12:56:56.150677+00:00",
   "Es de Época": "2026-10-04T12:56:56.150677+00:00",
   "Euromex Sports": "2026-10-04T12:56:56.150677+00:00",
@@ -343,7 +343,7 @@
   "The Football Boutique": "2026-10-04T12:56:56.150677+00:00",
   "The Football Idiots": "2026-12-04T14:20:52.378530+00:00",
   "The Football Room": "2026-10-04T12:56:56.150677+00:00",
-  "The Football Temple": "2026-12-05T13:20:55.292858+00:00",
+  "The Football Temple": "2026-12-05T13:51:02.055805+00:00",
   "The Footballshirt Vault": "2026-10-04T12:56:56.150677+00:00",
   "The Kit Dealer": "2026-10-04T12:56:56.150677+00:00",
   "The Kitman 97": "2026-11-28T19:39:28.416386+00:00",
@@ -1930,12 +1930,6 @@
   }
  },
  "laeufe": [
-  {
-   "modus": "radar",
-   "neu": 1,
-   "still": 0,
-   "zeit": "2026-11-27T10:15:14.721564+00:00"
-  },
   {
    "modus": "drop",
    "neu": 0,
@@ -4329,17 +4323,20 @@
    "neu": 0,
    "still": 0,
    "zeit": "2026-12-05T13:39:14.201195+00:00"
+  },
+  {
+   "modus": "drop",
+   "neu": 0,
+   "still": 0,
+   "zeit": "2026-12-05T13:51:02.055805+00:00"
   }
  ],
  "last_full": "2026-12-05T05:35:53.388605+00:00",
  "last_run": {
   "mode": "drop",
-  "time": "2026-12-05T13:39:14.201195+00:00"
+  "time": "2026-12-05T13:51:02.055805+00:00"
  },
- "netzfehler": [
-  "1Klopp Shop",
-  "Vintage Kit Co"
- ],
+ "netzfehler": [],
  "platforms": {
   "https://1kloppshop.com": "shopify",
   "https://2ndseasonkits.ch": "shopify",
