@@ -1,9 +1,11 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 06.12. 09:09 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 06.12. 09:39 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
+| 06.12. 09:39 | 09.11. 09:38 | 390 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau | drop |
+| 06.12. 09:39 | 27.11. 09:39 | 119 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C | drop |
 | 06.12. 09:09 | 09.10. 11:08 | 5 | Het Shirthuis | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 06.12. 09:09 | 13.11. 20:08 | 2 | Trikot Store | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 06.12. 06:35 | 10.11. 06:45 | 29 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by S | full |
@@ -12,8 +14,6 @@ Probleme der letzten 30 Tage, zusammengefasst. Stand 06.12. 09:09 Uhr. Wird bei 
 | 06.12. 06:35 | 06.12. 06:35 | 1 | Seitenprüfung | www.topbinzfootballshirts.co.uk: 25 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×22, 403 ×3) | full |
 | 06.12. 06:35 | 27.11. 11:01 | 10 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by | full |
 | 05.12. 20:09 | 10.10. 18:38 | 5 | The Kitman 97 | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
-| 05.12. 18:39 | 09.11. 09:38 | 389 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau | drop |
-| 05.12. 18:39 | 27.11. 09:39 | 118 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C | drop |
 | 05.12. 06:35 | 15.11. 15:47 | 26 | Classic Football Shirts | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | priority, full |
 | 05.12. 06:35 | 04.12. 06:35 | 2 | Seitenprüfung | www.topbinzfootballshirts.co.uk: 4 Seite(n) nicht prüfbar (403 ×3, übersprungen (Shop nicht erreichbar) ×1) | full |
 | 05.12. 06:35 | 09.10. 06:34 | 18 | The Third Kit | keine Produkte erhalten (HTTP 202 ×4) | full |
