@@ -1,6 +1,6 @@
 # Trikot-Tracker
 
-Stand: 06.12.2026 13:09 Uhr (drop), 366 aktuelle Treffer in XL/XXL
+Stand: 06.12.2026 13:39 Uhr (drop), 365 aktuelle Treffer in XL/XXL
 
 ## Thiago (4)
 
@@ -442,7 +442,7 @@ Stand: 06.12.2026 13:09 Uhr (drop), 366 aktuelle Treffer in XL/XXL
 | [Bayern München 15/16 Arturo Vidal](https://www.kitts.de/l/6aa05f71-df22-4392-b915-ebdcbbdf0a2d) | XL | Excellent | 86.31 EUR | kitts.de | 01.10. |
 | [2016-17 Bayern Munich Home Shirt Vidal #23 (LS)](https://www.legacyfootballshirts.com/products/bayern-munich-home-shirt-2016-17-vidal-23-longsleeve-a0641) | XL | Very Good | 79.99 EUR | Legacy Football Shirts | 01.10. |
 
-## WM 2006 (70)
+## WM 2006 (69)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
@@ -495,7 +495,6 @@ Stand: 06.12.2026 13:09 Uhr (drop), 366 aktuelle Treffer in XL/XXL
 | [NETHERLANDS 2006 COCU AWAY SHIRT (XL) NIKE](https://kickoffvintage.com/products/netherlands-2006-cocu-away-shirt-xl-nike-ned-00218) | XL | Excellent | 124.99 EUR | Kickoff Vintage | 05.10. |
 | [Maglia Away Germania Adidas Klose 11 2006](https://le7sorelle.it/products/maglia-away-germania-adidas-klose-11-2006) | XL |  | 129.00 EUR | Le 7 Sorelle | 05.10. |
 | [Maglia Away Italia Puma Pirlo 21 Mondiale 2006](https://le7sorelle.it/products/maglia-away-italia-puma-pirlo-21-mondiale-2006) | XL |  | 139.00 EUR | Le 7 Sorelle | 05.10. |
-| [maglia home tunisia 2006/2007 jaziri 5](https://le7sorelle.it/products/maglia-home-tunisia-2006-2007-jaziri-5) | XL |  | 149.00 EUR | Le 7 Sorelle | 05.10. |
 | [2006/2008 - France - HENRY #12 (XL)](https://theshirttemple.com/product/2006-2008-france-henry-12-xl-1) | XL | Very Good | 146.23 EUR | theshirttemple.com | 05.10. |
 | [Trikot - Deutschland - Lukas Podolski - 2006 - XL - Heim](https://trikotparadies.shop/products/trikot-deutschland-lukas-podolski-2006-ggg-heim) | XL | 7.5/10 | 79.00 EUR | Trikotparadies | 05.10. |
 | [Klose, DFB, Deutschland Heimtrikot 2006 (XL)](https://footballtrikotsberlin.com/products/klose-dfb-deutschland-heimtrikot-2006-xl) | XL | 8/10 | 119.90 EUR | Football Trikots Berlin | 04.10. |
