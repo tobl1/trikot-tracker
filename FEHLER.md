@@ -1,9 +1,11 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 06.12. 17:50 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 06.12. 18:09 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
+| 06.12. 18:09 | 06.12. 18:09 | 1 | Oh Calcio | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
+| 06.12. 18:09 | 06.12. 18:09 | 1 | The Third Kit | unvollständig, 1x gedrosselt (HTTP 429) | drop |
 | 06.12. 17:39 | 09.11. 09:38 | 404 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau | drop |
 | 06.12. 17:39 | 27.11. 09:39 | 133 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C | drop |
 | 06.12. 09:09 | 09.10. 11:08 | 5 | Het Shirthuis | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |

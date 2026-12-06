@@ -234,6 +234,16 @@
   ],
   "quelle": "Nostalgic Football Shirts"
  },
+ "Oh Calcio|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 1,
+  "erst": "2026-12-06T17:09:24.988563+00:00",
+  "letzt": "2026-12-06T17:09:24.988563+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Oh Calcio"
+ },
  "Pardon My Kicks|Bestandseinbruch: 272 statt 1011 Produkte (1. Gesamt-Run in Folge), Abruffehler?": {
   "anzahl": 1,
   "erst": "2026-11-24T05:40:58.461480+00:00",
@@ -514,6 +524,16 @@
   "meldung": "keine Produkte erhalten (HTTP 202 ×4)",
   "modi": [
    "full"
+  ],
+  "quelle": "The Third Kit"
+ },
+ "The Third Kit|unvollständig, 1x gedrosselt (HTTP 429)": {
+  "anzahl": 1,
+  "erst": "2026-12-06T17:09:24.988563+00:00",
+  "letzt": "2026-12-06T17:09:24.988563+00:00",
+  "meldung": "unvollständig, 1x gedrosselt (HTTP 429)",
+  "modi": [
+   "drop"
   ],
   "quelle": "The Third Kit"
  },
