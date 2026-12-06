@@ -1,14 +1,16 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 06.12. 06:35 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 06.12. 09:09 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
+| 06.12. 09:09 | 09.10. 11:08 | 5 | Het Shirthuis | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
+| 06.12. 09:09 | 13.11. 20:08 | 2 | Trikot Store | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 06.12. 06:35 | 10.11. 06:45 | 29 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by S | full |
 | 06.12. 06:35 | 05.10. 06:46 | 65 | Football Legends Kits | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | full |
 | 06.12. 06:35 | 10.11. 06:45 | 29 | Seitenprüfung | www.classicfootballcollectibles.com: 1 Seite(n) nicht prüfbar (403 ×1) | full |
-| 06.12. 06:35 | 27.11. 11:01 | 10 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by | full |
 | 06.12. 06:35 | 06.12. 06:35 | 1 | Seitenprüfung | www.topbinzfootballshirts.co.uk: 25 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×22, 403 ×3) | full |
+| 06.12. 06:35 | 27.11. 11:01 | 10 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by | full |
 | 05.12. 20:09 | 10.10. 18:38 | 5 | The Kitman 97 | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 05.12. 18:39 | 09.11. 09:38 | 389 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau | drop |
 | 05.12. 18:39 | 27.11. 09:39 | 118 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C | drop |
@@ -40,7 +42,6 @@ Probleme der letzten 30 Tage, zusammengefasst. Stand 06.12. 06:35 Uhr. Wird bei 
 | 24.11. 06:40 | 24.11. 06:40 | 1 | Pardon My Kicks | Bestandseinbruch: 272 statt 1011 Produkte (1. Gesamt-Run in Folge), Abruffehler? | full |
 | 23.11. 06:41 | 22.11. 06:41 | 2 | Top Vintage Football Shirts | keine Produkte erhalten (HTTP 521 ×84) | full |
 | 21.11. 10:09 | 17.10. 10:38 | 3 | Nostalgic Football Shirts | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
-| 20.11. 18:38 | 09.10. 11:08 | 4 | Het Shirthuis | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 20.11. 09:49 | 20.11. 09:49 | 1 | Seitenprüfung | classic-shirts.com: 12 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×9, Verbindung ×3) | priority |
 | 20.11. 09:08 | 20.11. 09:08 | 1 | RetrOriginalFootball | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 20.11. 06:38 | 20.11. 06:38 | 1 | Seitenprüfung | classic-shirts.com: 74 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×71, Verbindung ×3) | full |
@@ -56,7 +57,6 @@ Probleme der letzten 30 Tage, zusammengefasst. Stand 06.12. 06:35 Uhr. Wird bei 
 | 14.11. 06:48 | 14.11. 06:48 | 1 | Legit Football Shirts | keine Produkte erhalten (HTTP 404 ×4) | full |
 | 14.11. 06:48 | 14.11. 06:48 | 1 | Seitenprüfung | classic-shirts.com: 89 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×86, Verbindung ×3) | full |
 | 13.11. 21:48 | 13.11. 06:42 | 4 | Seitenprüfung | classic-shirts.com: 19 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×16, Verbindung ×3) | full, priority |
-| 13.11. 20:08 | 13.11. 20:08 | 1 | Trikot Store | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 12.11. 21:48 | 25.10. 09:47 | 11 | Seitenprüfung | classic-shirts.com: 13 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×10, Verbindung ×3) | priority |
 | 12.11. 06:45 | 12.11. 06:45 | 1 | Football & Vintage Amsterdam | unvollständig, Abruf brach nach 100 Produkten ab (HTTP 403) | full |
 | 12.11. 06:45 | 23.10. 06:35 | 4 | RB-Jerseys | ConnectionError: HTTPSConnectionPool(host='www.rb-jerseys.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused  | full |

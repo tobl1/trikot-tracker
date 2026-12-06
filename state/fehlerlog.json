@@ -153,9 +153,9 @@
   "quelle": "Football Trikots Berlin"
  },
  "Het Shirthuis|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
-  "anzahl": 4,
+  "anzahl": 5,
   "erst": "2026-10-09T09:08:03.819185+00:00",
-  "letzt": "2026-11-20T17:38:31.939832+00:00",
+  "letzt": "2026-12-06T08:09:27.204898+00:00",
   "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
   "modi": [
    "drop"
@@ -559,9 +559,9 @@
   "quelle": "Top Vintage Football Shirts"
  },
  "Trikot Store|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
-  "anzahl": 1,
+  "anzahl": 2,
   "erst": "2026-11-13T19:08:27.855419+00:00",
-  "letzt": "2026-11-13T19:08:27.855419+00:00",
+  "letzt": "2026-12-06T08:09:27.204898+00:00",
   "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
   "modi": [
    "drop"
