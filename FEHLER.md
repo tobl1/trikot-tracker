@@ -1,12 +1,12 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 12.12. 10:39 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 12.12. 11:09 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
-| 12.12. 10:39 | 09.11. 09:38 | 491 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau | drop |
+| 12.12. 11:09 | 09.11. 09:38 | 492 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau | drop |
+| 12.12. 11:09 | 27.11. 09:39 | 221 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C | drop |
 | 12.12. 10:39 | 17.10. 10:38 | 4 | Nostalgic Football Shirts | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
-| 12.12. 10:39 | 27.11. 09:39 | 220 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C | drop |
 | 12.12. 09:48 | 12.12. 09:48 | 1 | Seitenprüfung | classic-shirts.com: 18 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×15, Verbindung ×3) | priority |
 | 12.12. 06:34 | 10.11. 06:45 | 35 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by S | full |
 | 12.12. 06:34 | 05.10. 06:46 | 71 | Football Legends Kits | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | full |
