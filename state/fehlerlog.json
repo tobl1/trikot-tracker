@@ -10,9 +10,9 @@
   "quelle": "1Klopp Shop"
  },
  "1Klopp Shop|SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau": {
-  "anzahl": 490,
+  "anzahl": 491,
   "erst": "2026-11-09T08:38:30.001435+00:00",
-  "letzt": "2026-12-12T08:39:29.871492+00:00",
+  "letzt": "2026-12-12T09:39:26.337863+00:00",
   "meldung": "SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau",
   "modi": [
    "drop"
@@ -195,9 +195,9 @@
   "quelle": "Legit Football Shirts"
  },
  "Nostalgic Football Shirts|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
-  "anzahl": 3,
+  "anzahl": 4,
   "erst": "2026-10-17T08:38:03.140057+00:00",
-  "letzt": "2026-11-21T09:09:52.851154+00:00",
+  "letzt": "2026-12-12T09:39:26.337863+00:00",
   "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
   "modi": [
    "drop"
@@ -641,9 +641,9 @@
   "quelle": "Vintage Kit Co"
  },
  "Vintage Kit Co|SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C": {
-  "anzahl": 219,
+  "anzahl": 220,
   "erst": "2026-11-27T08:39:32.970418+00:00",
-  "letzt": "2026-12-12T08:39:29.871492+00:00",
+  "letzt": "2026-12-12T09:39:26.337863+00:00",
   "meldung": "SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C",
   "modi": [
    "drop"

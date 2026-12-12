@@ -1,12 +1,13 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 12.12. 10:09 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 12.12. 10:39 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
+| 12.12. 10:39 | 09.11. 09:38 | 491 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau | drop |
+| 12.12. 10:39 | 17.10. 10:38 | 4 | Nostalgic Football Shirts | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
+| 12.12. 10:39 | 27.11. 09:39 | 220 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C | drop |
 | 12.12. 09:48 | 12.12. 09:48 | 1 | Seitenprüfung | classic-shirts.com: 18 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×15, Verbindung ×3) | priority |
-| 12.12. 09:39 | 09.11. 09:38 | 490 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau | drop |
-| 12.12. 09:39 | 27.11. 09:39 | 219 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C | drop |
 | 12.12. 06:34 | 10.11. 06:45 | 35 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by S | full |
 | 12.12. 06:34 | 05.10. 06:46 | 71 | Football Legends Kits | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | full |
 | 12.12. 06:34 | 10.11. 06:45 | 35 | Seitenprüfung | www.classicfootballcollectibles.com: 1 Seite(n) nicht prüfbar (403 ×1) | full |
@@ -52,7 +53,6 @@ Probleme der letzten 30 Tage, zusammengefasst. Stand 12.12. 10:09 Uhr. Wird bei 
 | 24.11. 06:40 | 19.11. 06:39 | 3 | Football Second Hand | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | full |
 | 24.11. 06:40 | 24.11. 06:40 | 1 | Pardon My Kicks | Bestandseinbruch: 272 statt 1011 Produkte (1. Gesamt-Run in Folge), Abruffehler? | full |
 | 23.11. 06:41 | 22.11. 06:41 | 2 | Top Vintage Football Shirts | keine Produkte erhalten (HTTP 521 ×84) | full |
-| 21.11. 10:09 | 17.10. 10:38 | 3 | Nostalgic Football Shirts | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 20.11. 09:49 | 20.11. 09:49 | 1 | Seitenprüfung | classic-shirts.com: 12 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×9, Verbindung ×3) | priority |
 | 20.11. 09:08 | 20.11. 09:08 | 1 | RetrOriginalFootball | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 20.11. 06:38 | 20.11. 06:38 | 1 | Seitenprüfung | classic-shirts.com: 74 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×71, Verbindung ×3) | full |
