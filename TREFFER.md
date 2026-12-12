@@ -1,6 +1,6 @@
 # Trikot-Tracker
 
-Stand: 12.12.2026 12:50 Uhr (drop), 364 aktuelle Treffer in XL/XXL
+Stand: 12.12.2026 13:09 Uhr (drop), 367 aktuelle Treffer in XL/XXL
 
 ## Thiago (4)
 
@@ -260,10 +260,12 @@ Stand: 12.12.2026 12:50 Uhr (drop), 364 aktuelle Treffer in XL/XXL
 | [Trikot - Real Madrid - Toni Kroos - 2018/2019 - XL - Drittes](https://trikotparadies.shop/products/trikot-real-madrid-toni-kroos-2018-2019-xl-drittes) | XL |  | 79.00 EUR | Trikotparadies | 01.10. |
 | [2022-23 Real Madrid adidas Third Shirt Kroos #8 *w/tags* XL](https://www.vintagefootballshirts.com/products/2022-23-real-madrid-adidas-third-shirt-kroos-8-w-tags-xl) | XL |  | 119.95 EUR | Vintage Football Shirts | 01.10. |
 
-## Nike Total 90 (2004-06) (16)
+## Nike Total 90 (2004-06) (18)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
+| [Nederland 2004 Thuis Shirt Davids #8 (XL)](https://thefootballtemple.com/products/nederland-2004-thuis-shirt-davids-8-xl-7742) | XL | 7/10 | 139.95 EUR | The Football Temple | 12.12. |
+| [Nederland 2004 Thuis Shirt Davids #8 (XL)](https://thefootballtemple.com/products/nederland-2004-thuis-shirt-davids-8-xl-7741) | XL | 8/10 | 144.95 EUR | The Football Temple | 12.12. |
 | [maglia calcio vintage Juventus Buffon Nike shirt 2004 2005 jersey Sky Sport XL](https://greensportvintage.com/products/maglia-calcio-vintage-juventus-buffon-nike-shirt-2004-2005-jersey-sky-sport-xl) | XL | 8/10 | 169.90 EUR | Green Sport Vintage | 11.12. |
 | [2004/06 Holland Home Football Shirt (XL) Nike #10 V. Nistelrooy](https://casualfootballshirts.co.uk/products/2004-06-holland-home-football-shirt-xl-nike-10-v-nistelrooy) | XL | Excellent | 100.00 GBP | Casual Football Shirts | 04.12. |
 | [2004/06 Holland Home Football Shirt (XL) Nike #10 V. Nistelrooy](https://footballfinery.co.uk/products/2004-06-holland-home-football-shirt-xl-nike-10-v-nistelrooy-ff308396) | XL | Excellent | 122.95 EUR | Football Finery | 04.12. |
@@ -386,10 +388,11 @@ Stand: 12.12.2026 12:50 Uhr (drop), 364 aktuelle Treffer in XL/XXL
 | [2006/08 Holland Away Football Shirt (XL) Nike #11 Van Der Vaart](https://footballfinery.co.uk/products/2006-08-holland-away-football-shirt-xl-nike-11-van-der-vaart-ff307463) | XL | Excellent | 122.95 EUR | Football Finery | 20.11. |
 | [2000/01 Ajax Van der Vaart #23 Home Shirt (XL) Adidas](https://first11shirts.com/products/2000-01-ajax-van-der-vaart-23-home-shirt-xl-adidas) | XL |  | 149.99 EUR | First 11 Shirts | 19.11. |
 
-## Van Nistelrooy (18)
+## Van Nistelrooy (19)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
+| [Nederland 2002 Thuis Shirt Van Nistelrooy #9 (XXL)](https://thefootballtemple.com/products/nederland-2002-thuis-shirt-van-nistelrooy-9-xxl-7724) | XXL | 8/10 | 149.95 EUR | The Football Temple | 12.12. |
 | [2004/06 Holland Home Football Shirt (XL) Nike #10 V. Nistelrooy](https://casualfootballshirts.co.uk/products/2004-06-holland-home-football-shirt-xl-nike-10-v-nistelrooy) | XL | Excellent | 100.00 GBP | Casual Football Shirts | 04.12. |
 | [2004/06 Holland Home Football Shirt (XL) Nike #10 V. Nistelrooy](https://footballfinery.co.uk/products/2004-06-holland-home-football-shirt-xl-nike-10-v-nistelrooy-ff308396) | XL | Excellent | 122.95 EUR | Football Finery | 04.12. |
 | [2004/06 - Pays-Bas - Van Nistelrooy #10 (2XL)](https://www.vintagefootballarea.com/products/2004-06-pays-bas-van-nistelrooy-10-2xl-1) | XXL |  | 149.99 EUR | Vintage Football Area | 26.11. |
