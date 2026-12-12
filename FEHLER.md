@@ -1,9 +1,11 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 12.12. 15:39 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 12.12. 15:49 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
+| 12.12. 15:49 | 15.11. 15:47 | 29 | Classic Football Shirts | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | priority, full |
+| 12.12. 15:49 | 12.12. 15:49 | 1 | Seitenprüfung | classic-shirts.com: 20 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×17, Verbindung ×3) | priority |
 | 12.12. 11:09 | 09.11. 09:38 | 492 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau | drop |
 | 12.12. 11:09 | 27.11. 09:39 | 221 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C | drop |
 | 12.12. 10:39 | 17.10. 10:38 | 4 | Nostalgic Football Shirts | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
@@ -20,7 +22,6 @@ Probleme der letzten 30 Tage, zusammengefasst. Stand 12.12. 15:39 Uhr. Wird bei 
 | 11.12. 06:37 | 11.12. 06:37 | 1 | The 12th Man Retro | Bestandseinbruch: 632 statt 1272 Produkte (1. Gesamt-Run in Folge), Abruffehler? | full |
 | 10.12. 18:39 | 08.10. 18:38 | 12 | First 11 Shirts | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 10.12. 17:39 | 08.10. 16:08 | 10 | Kickoff Vintage | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
-| 10.12. 15:49 | 15.11. 15:47 | 28 | Classic Football Shirts | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | priority, full |
 | 10.12. 15:49 | 10.12. 15:49 | 1 | Seitenprüfung | classic-shirts.com: 1 Seite(n) nicht prüfbar (Verbindung ×1) | priority |
 | 10.12. 15:39 | 09.10. 11:08 | 6 | Het Shirthuis | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 09.12. 15:54 | 09.12. 15:54 | 1 | Football Thrift Shop | ConnectionError: HTTPSConnectionPool(host='footballthrift.shop', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products? | drop |

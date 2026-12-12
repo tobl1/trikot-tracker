@@ -31,9 +31,9 @@
   "quelle": "3kots"
  },
  "Classic Football Shirts|gesperrt (HTTP 403), blockt vermutlich Server-Adressen": {
-  "anzahl": 28,
+  "anzahl": 29,
   "erst": "2026-11-15T14:47:58.000997+00:00",
-  "letzt": "2026-12-10T14:49:48.415885+00:00",
+  "letzt": "2026-12-12T14:49:14.244628+00:00",
   "meldung": "gesperrt (HTTP 403), blockt vermutlich Server-Adressen",
   "modi": [
    "priority",
@@ -322,6 +322,16 @@
   "meldung": "classic-shirts.com: 19 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×16, Verbindung ×3)",
   "modi": [
    "full",
+   "priority"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|classic-shirts.com: 20 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×17, Verbindung ×3)": {
+  "anzahl": 1,
+  "erst": "2026-12-12T14:49:14.244628+00:00",
+  "letzt": "2026-12-12T14:49:14.244628+00:00",
+  "meldung": "classic-shirts.com: 20 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×17, Verbindung ×3)",
+  "modi": [
    "priority"
   ],
   "quelle": "Seitenprüfung"
