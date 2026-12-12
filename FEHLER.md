@@ -1,9 +1,11 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 12.12. 09:09 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 12.12. 09:39 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
+| 12.12. 09:39 | 09.11. 09:38 | 490 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau | drop |
+| 12.12. 09:39 | 27.11. 09:39 | 219 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C | drop |
 | 12.12. 06:34 | 10.11. 06:45 | 35 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by S | full |
 | 12.12. 06:34 | 05.10. 06:46 | 71 | Football Legends Kits | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | full |
 | 12.12. 06:34 | 10.11. 06:45 | 35 | Seitenprüfung | www.classicfootballcollectibles.com: 1 Seite(n) nicht prüfbar (403 ×1) | full |
@@ -11,8 +13,6 @@ Probleme der letzten 30 Tage, zusammengefasst. Stand 12.12. 09:09 Uhr. Wird bei 
 | 12.12. 06:34 | 12.12. 06:34 | 1 | The 12th Man Retro | Bestandseinbruch: 632 statt 1272 Produkte (2. Gesamt-Run in Folge), Abruffehler? | full |
 | 12.12. 06:34 | 27.11. 11:01 | 16 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by | full |
 | 12.12. 03:35 | 02.12. 06:36 | 2 | Seitenprüfung | classic-shirts.com: 3 Seite(n) nicht prüfbar (Verbindung ×3) | full, priority |
-| 11.12. 22:39 | 09.11. 09:38 | 489 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau | drop |
-| 11.12. 22:39 | 27.11. 09:39 | 218 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C | drop |
 | 11.12. 14:09 | 05.10. 06:46 | 17 | Kick It Vintage | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | full, drop, priority |
 | 11.12. 06:37 | 30.11. 06:36 | 4 | Seitenprüfung | www.kitts.de: 1 Seite(n) nicht prüfbar (404 ×1) | full |
 | 11.12. 06:37 | 11.12. 06:37 | 1 | The 12th Man Retro | Bestandseinbruch: 632 statt 1272 Produkte (1. Gesamt-Run in Folge), Abruffehler? | full |
