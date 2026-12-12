@@ -51,16 +51,6 @@
   ],
   "quelle": "First 11 Shirts"
  },
- "Football & Vintage Amsterdam|unvollständig, Abruf brach nach 100 Produkten ab (HTTP 403)": {
-  "anzahl": 1,
-  "erst": "2026-11-12T05:45:22.187195+00:00",
-  "letzt": "2026-11-12T05:45:22.187195+00:00",
-  "meldung": "unvollständig, Abruf brach nach 100 Produkten ab (HTTP 403)",
-  "modi": [
-   "full"
-  ],
-  "quelle": "Football & Vintage Amsterdam"
- },
  "Football Legends Kits|gesperrt (HTTP 403), blockt vermutlich Server-Adressen": {
   "anzahl": 71,
   "erst": "2026-10-05T04:46:05.303906+00:00",
@@ -243,16 +233,6 @@
    "full"
   ],
   "quelle": "Pardon My Kicks"
- },
- "RB-Jerseys|ConnectionError: HTTPSConnectionPool(host='www.rb-jerseys.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused ": {
-  "anzahl": 4,
-  "erst": "2026-10-23T04:35:42.529271+00:00",
-  "letzt": "2026-11-12T05:45:22.187195+00:00",
-  "meldung": "ConnectionError: HTTPSConnectionPool(host='www.rb-jerseys.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused ",
-  "modi": [
-   "full"
-  ],
-  "quelle": "RB-Jerseys"
  },
  "RB-Jerseys|ConnectionError: HTTPSConnectionPool(host='www.rb-jerseys.com', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?p": {
   "anzahl": 19,
