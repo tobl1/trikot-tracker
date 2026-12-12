@@ -1,6 +1,6 @@
 # Trikot-Tracker
 
-Stand: 12.12.2026 13:09 Uhr (drop), 367 aktuelle Treffer in XL/XXL
+Stand: 12.12.2026 13:20 Uhr (drop), 367 aktuelle Treffer in XL/XXL
 
 ## Thiago (4)
 
@@ -264,8 +264,8 @@ Stand: 12.12.2026 13:09 Uhr (drop), 367 aktuelle Treffer in XL/XXL
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
-| [Nederland 2004 Thuis Shirt Davids #8 (XL)](https://thefootballtemple.com/products/nederland-2004-thuis-shirt-davids-8-xl-7742) | XL | 7/10 | 139.95 EUR | The Football Temple | 12.12. |
 | [Nederland 2004 Thuis Shirt Davids #8 (XL)](https://thefootballtemple.com/products/nederland-2004-thuis-shirt-davids-8-xl-7741) | XL | 8/10 | 144.95 EUR | The Football Temple | 12.12. |
+| [Nederland 2004 Thuis Shirt Davids #8 (XL)](https://thefootballtemple.com/products/nederland-2004-thuis-shirt-davids-8-xl-7742) | XL | 7/10 | 139.95 EUR | The Football Temple | 12.12. |
 | [maglia calcio vintage Juventus Buffon Nike shirt 2004 2005 jersey Sky Sport XL](https://greensportvintage.com/products/maglia-calcio-vintage-juventus-buffon-nike-shirt-2004-2005-jersey-sky-sport-xl) | XL | 8/10 | 169.90 EUR | Green Sport Vintage | 11.12. |
 | [2004/06 Holland Home Football Shirt (XL) Nike #10 V. Nistelrooy](https://casualfootballshirts.co.uk/products/2004-06-holland-home-football-shirt-xl-nike-10-v-nistelrooy) | XL | Excellent | 100.00 GBP | Casual Football Shirts | 04.12. |
 | [2004/06 Holland Home Football Shirt (XL) Nike #10 V. Nistelrooy](https://footballfinery.co.uk/products/2004-06-holland-home-football-shirt-xl-nike-10-v-nistelrooy-ff308396) | XL | Excellent | 122.95 EUR | Football Finery | 04.12. |
