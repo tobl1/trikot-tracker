@@ -37,7 +37,7 @@ shops:
   - {name: Calcio Vintage, url: "https://calciovintage.com"}
   - {name: Granny's Football Store, url: "https://grannysfootballstore.com"}
   - {name: TSPN Calcio, rabatt: "10 % auf die erste Bestellung", url: "https://tspncalcio.com"}
-  - {name: The Third Kit, url: "https://thethirdkit.co.uk"}
+  - {name: The Third Kit, url: "https://thethirdkit.co.uk", plattform: fyj}   # liefert GitHub seit 02.10.2026 nur HTTP 202 (Sperre), FYJ deckt ab
   # Topbinz (ShopWired): bis 05.10.2026 403, dann erreichbar, seit 23.10.2026 wieder 403 aus GitHub (lokal 200), daher über FYJ. robots.txt verlangt
   # 10 Sek. Pause (Crawl-delay), Drop Fr 19 Uhr laut Nutzer. Drop-Run und Radar lesen nur die Neuheiten-Seite
   - {name: Topbinz, aktion: {text: "Black Friday: 20 % auf alles (laut Nutzer)", prozent: 20, bis: "2026-12-01"}, rabatt: "10 % bei Newsletter-Anmeldung", url: "https://www.topbinzfootballshirts.co.uk", plattform: fyj,   # seit 23.10.2026 403 aus GitHub (lokal 200), vorher html:
@@ -66,7 +66,7 @@ shops:
   - {name: Kickoff Vintage, url: "https://kickoffvintage.com"}
   - {name: Jerseys Hermanos, url: "https://jerseyshermanos.com"}
   - {name: Nanos Football Jerseys, aktion: {text: "Black Week: 20 % auf alles, 23. bis 30.11.", prozent: 20, bis: "2026-11-30"}, url: "https://nanosfootballjerseys.com"}
-  - {name: 1Klopp Shop, rabatt: "10 % auf die erste Bestellung", url: "https://1kloppshop.com"}
+  - {name: 1Klopp Shop, rabatt: "10 % auf die erste Bestellung", url: "https://1kloppshop.com", plattform: fyj}   # TLS-Fehler des Shops seit 09.11.2026 (auch lokal), über FYJ
   - {name: Kick It Vintage, url: "https://kickitvintage.de"}
   - {name: The Hoff Classics, url: "https://www.thehoffclassics.com", plattform: fyj}
   - {name: Trikotparadies, url: "https://trikotparadies.shop", drop: ["Fr 19:00"]}
@@ -160,7 +160,7 @@ shops:
 # Shorty Football Shirts: "Original" in jedem Titel, viele Bundesliga-Trikots, 1 Treffer
   - {name: Shorty Football Shirts, aktion: {text: "Black Friday: bis zu 55 % auf 88 Trikots", bis: "2026-12-01"}, url: "https://shortyfootballshirts.com", schnellcheck: nein}
 # Vintage Kit Co (UK, "All items are authentic", 80er bis 00er), klein, derzeit ohne Treffer
-  - {name: Vintage Kit Co, aktion: {text: "Black Friday: 20 % (laut Nutzer)", prozent: 20, bis: "2026-12-01"}, url: "https://vintagekitco.com", schnellcheck: nein}
+  - {name: Vintage Kit Co, aktion: {text: "Black Friday: 20 % (laut Nutzer)", prozent: 20, bis: "2026-12-01"}, url: "https://vintagekitco.com", schnellcheck: nein, plattform: fyj}   # TLS-Fehler des Shops seit 27.11.2026 (auch lokal), über FYJ
 # Football & Vintage Amsterdam (KVK-registriert, viel Match worn/issued), derzeit ohne Treffer
   - {name: Football & Vintage Amsterdam, url: "https://footballandvintageamsterdam.com", schnellcheck: nein}
 # The Shirt Collectors (UK): beflockte Trikots, Größe und Zustand im Titel, 6 Treffer (vorher nur über FYJ, Fundgrube)
@@ -184,6 +184,9 @@ shops:
 # Trikotlab (DE, Shopify, Nutzer 26.11.2026): kleiner Händler aus der Sammlerszene (vorher Flohmärkte), gebrauchte Trikots
 # 30 bis 55 €, viel Bundesliga und DFB, ca. 90 Artikel, Größe im Titel "(M)". Keine ausdrückliche Echtheitsgarantie
   - {name: Trikotlab, url: "https://trikotlab.de"}
+# Trikolinis (DE, Heinsberg, Shopify, Nutzer 18.12.2026): "originale Fußballtrikots", ca. 200 Artikel, Größe als Variante,
+# viel Bundesliga, auch Spielerversionen
+  - {name: Trikolinis, url: "https://trikolinis.com", schnellcheck: nein}
 # Kultkits (DE, Shopware 6, gebrauchte Originale, Größe im Titel "(XL)", Zustand auf der Produktseite)
   - {name: Kultkits, aktion: {text: "Black Friday: 10 % (laut Nutzer)", prozent: 10, bis: "2026-12-01"}, url: "https://kultkits.de", plattform: html, suche: "/search?search={q}", link: "a.product-name", schnellcheck: nein}
 # 2nd Season Kits (Schweiz, Shopify, CHF, klein: ca. 50 Artikel, viele beflockt), Nutzer 09.11.2026. Schweiz = nicht EU,

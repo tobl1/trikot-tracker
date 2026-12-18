@@ -834,3 +834,16 @@ sperren alle Bots mit `Disallow: /`, keine offene Such-Schnittstelle, also weite
 - 27.11. nachmittags: zeitweise Grenze 175 € auf Wunsch des Nutzers wieder raus (zurück auf 150 €, Rabatte bleiben
   eingerechnet). Zählung auf den Daten: 364 Treffer bis 150 € ohne Rabatt, 395 mit Rabatt (+31, v. a. Classic Football Shirts 9,
   Classic11 6), 480 bei 175 € mit Rabatt
+
+## Status 18.12.2026
+
+- Neu: Trikolinis (trikolinis.com, Heinsberg, Shopify, seit 11/2026, ca. 200 Originale, 65 in XL/XXL, Probelauf ohne Treffer).
+  Websuche nach weiteren Shops ergab nur eBay-Verkäufer und bekannte Shops
+- 1Klopp Shop (TLS-Fehler seit 09.11., 600 Einträge im Fehler-Log), Vintage Kit Co (TLS seit 27.11.) und The Third Kit
+  (HTTP 202 seit Oktober) auf `plattform: fyj`. Beide TLS-Fehler auch lokal ("handshake failure"), also beim Shop
+- **Classic Football Shirts aus GitHub gesperrt (403) seit 15.11.2026**, aktuell 0 CFS-Treffer in der App, CFS fehlt bei FYJ.
+  Cloudflare wird nicht umgangen; Nutzer muss CFS selbst im Blick behalten (App/Newsletter des Shops)
+- Meldungen #148 bis #160 fast nur Zustand/Flock (VFA, Kick It, Trikotparadies, Those Days), nicht per Text lösbar. #149
+  Those Days "Fan Shirt" (Barça 09/10) als unpassend gemeldet, Einzelfall. Push-Abo am 14.12. erloschen, Nutzer hat neu
+  aktiviert (#154). 44Trikots über die Fundgrube aufgenommen (#158), läuft mit 740 Artikeln
+
