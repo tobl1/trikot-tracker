@@ -333,7 +333,7 @@
   "labels": [
    "WM 2006"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "99.99 EUR",
   "prios": [
    "normal"
@@ -11890,7 +11890,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T11:50:49.046782+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "preis_runter": {
    "prozent": 31,
    "von": "230.00 EUR",
@@ -11919,7 +11919,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T11:50:49.046782+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "preis_runter": {
    "prozent": 31,
    "von": "222.00 EUR",
@@ -11967,6 +11967,56 @@
   },
   "zustand": "7/10",
   "zustand_notiz": "Staat van het shirt: 7/10"
+ },
+ "devoetbaltempel.nl/products/nederland-2004-thuis-shirt-stam-3-xl-7799": {
+  "first": "2026-12-19T12:08:40.522420+00:00",
+  "groesse_quelle": "auswahl",
+  "image": "https://cdn.shopify.com/s/files/1/0540/6395/6163/files/IMG_6705-Photoroom.png?v=1797506751",
+  "labels": [
+   "Nike Total 90 (2004-06)"
+  ],
+  "last": "2026-12-19T12:08:40.522420+00:00",
+  "price": "153.00 EUR",
+  "prios": [
+   "normal"
+  ],
+  "shop": "Devoetbaltempel",
+  "size": "XL",
+  "teuer": true,
+  "title": "Nederland 2004 Thuis Shirt Stam #3 (XL)",
+  "url": "https://devoetbaltempel.nl/products/nederland-2004-thuis-shirt-stam-3-xl-7799",
+  "via": "direkt",
+  "warum": {
+   "Nike Total 90 (2004-06)": "Team „nederland“, Saison „2004“, Variante „thuis“, mit Flock"
+  },
+  "zustand": "8/10",
+  "zustand_notiz": "Staat van het shirt: 8/10"
+ },
+ "devoetbaltempel.nl/products/nederland-2006-thuis-shirt-van-nistelrooy-9-xl-7819": {
+  "first": "2026-12-19T12:08:40.522420+00:00",
+  "groesse_quelle": "auswahl",
+  "image": "https://cdn.shopify.com/s/files/1/0540/6395/6163/files/IMG_6729-Photoroom.png?v=1797505668",
+  "labels": [
+   "Van Nistelrooy",
+   "WM 2006"
+  ],
+  "last": "2026-12-19T12:08:40.522420+00:00",
+  "price": "120.00 EUR",
+  "prios": [
+   "normal"
+  ],
+  "shop": "Devoetbaltempel",
+  "size": "XL",
+  "teuer": false,
+  "title": "Nederland 2006 Thuis Shirt Van Nistelrooy #9 (XL)",
+  "url": "https://devoetbaltempel.nl/products/nederland-2006-thuis-shirt-van-nistelrooy-9-xl-7819",
+  "via": "direkt",
+  "warum": {
+   "Van Nistelrooy": "Name „van nistelrooy“",
+   "WM 2006": "Team „nederland“, Saison „2006“, Variante „thuis“, mit Flock"
+  },
+  "zustand": "8/10",
+  "zustand_notiz": "Staat van het shirt: 8/10"
  },
  "devoetbaltempel.nl/products/nederland-2026-thuis-shirt-de-jong-21-xl-7439": {
   "first": "2026-11-21T12:09:42.519003+00:00",
@@ -13701,7 +13751,7 @@
   "labels": [
    "WM 2006"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "89.90 EUR",
   "prios": [
    "normal"
@@ -14449,7 +14499,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "122.95 EUR",
   "prios": [
    "normal"
@@ -14941,7 +14991,7 @@
   "labels": [
    "WM 2006"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "99.99 EUR",
   "prios": [
    "normal"
@@ -15497,7 +15547,7 @@
   "labels": [
    "Thiago"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "69.00 EUR",
   "prios": [
    "hoch"
@@ -19482,7 +19532,7 @@
   "labels": [
    "Torres (Fernando)"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "399.99 EUR",
   "prios": [
    "normal"
@@ -19530,7 +19580,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "219.99 EUR",
   "prios": [
    "normal"
@@ -19671,7 +19721,7 @@
   "labels": [
    "Benzema"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "29990.00 HUF",
   "prios": [
    "normal"
@@ -19692,7 +19742,7 @@
   "labels": [
    "Holland Heim 2010/11"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "49,95 €",
   "prios": [
    "normal"
@@ -19765,7 +19815,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "219,95 €",
   "prios": [
    "normal"
@@ -19839,7 +19889,7 @@
   "labels": [
    "WM 2006"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "124,95 €",
   "prios": [
    "normal"
@@ -19861,7 +19911,7 @@
   "labels": [
    "Kroos"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "99,95 €",
   "prios": [
    "normal"
@@ -19883,7 +19933,7 @@
   "labels": [
    "Van der Vaart"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "114,95 €",
   "prios": [
    "normal"
@@ -19905,7 +19955,7 @@
   "labels": [
    "Ribéry"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "139,95 €",
   "prios": [
    "normal"
@@ -19977,7 +20027,7 @@
   "labels": [
    "Henry"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "159.95 EUR",
   "prios": [
    "normal"
@@ -20201,7 +20251,7 @@
   "labels": [
    "Inter 2004-06"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "129.95 EUR",
   "prios": [
    "normal"
@@ -20694,7 +20744,7 @@
   "labels": [
    "WM 2006"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "899.00 SEK",
   "prios": [
    "normal"
@@ -20718,7 +20768,7 @@
   "labels": [
    "Kroos"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "84.99 EUR",
   "prios": [
    "normal"
@@ -22202,7 +22252,7 @@
   "labels": [
    "Ribéry"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "94.95 EUR",
   "prios": [
    "normal"
@@ -22393,7 +22443,7 @@
   "labels": [
    "WM 2006"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "114.95 EUR",
   "prios": [
    "normal"
@@ -22443,7 +22493,7 @@
   "labels": [
    "WM 2006"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "preis_runter": {
    "prozent": 16,
    "von": "249.99 EUR",
@@ -22473,7 +22523,7 @@
   "labels": [
    "WM 2006"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "125.00 EUR",
   "prios": [
    "normal"
@@ -22498,7 +22548,7 @@
   "labels": [
    "Benzema"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "99.00 EUR",
   "prios": [
    "normal"
@@ -22611,7 +22661,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "220.95 EUR",
   "prios": [
    "normal"
@@ -22886,7 +22936,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T11:50:49.046782+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "144.95 EUR",
   "prios": [
    "normal"
@@ -22910,7 +22960,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T11:50:49.046782+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "139.95 EUR",
   "prios": [
    "normal"
@@ -22950,6 +23000,56 @@
   },
   "zustand": "7/10",
   "zustand_notiz": "Staat van het shirt: 7/10"
+ },
+ "thefootballtemple.com/products/nederland-2004-thuis-shirt-stam-3-xl-7799": {
+  "first": "2026-12-19T12:08:40.522420+00:00",
+  "groesse_quelle": "auswahl",
+  "image": "https://cdn.shopify.com/s/files/1/0540/6395/6163/files/IMG_6705-Photoroom.png?v=1797506751",
+  "labels": [
+   "Nike Total 90 (2004-06)"
+  ],
+  "last": "2026-12-19T12:08:40.522420+00:00",
+  "price": "139.95 EUR",
+  "prios": [
+   "normal"
+  ],
+  "shop": "The Football Temple",
+  "size": "XL",
+  "teuer": false,
+  "title": "Nederland 2004 Thuis Shirt Stam #3 (XL)",
+  "url": "https://thefootballtemple.com/products/nederland-2004-thuis-shirt-stam-3-xl-7799",
+  "via": "direkt",
+  "warum": {
+   "Nike Total 90 (2004-06)": "Team „nederland“, Saison „2004“, Variante „thuis“, mit Flock"
+  },
+  "zustand": "8/10",
+  "zustand_notiz": "Staat van het shirt: 8/10"
+ },
+ "thefootballtemple.com/products/nederland-2006-thuis-shirt-van-nistelrooy-9-xl-7819": {
+  "first": "2026-12-19T12:08:40.522420+00:00",
+  "groesse_quelle": "auswahl",
+  "image": "https://cdn.shopify.com/s/files/1/0540/6395/6163/files/IMG_6729-Photoroom.png?v=1797505668",
+  "labels": [
+   "Van Nistelrooy",
+   "WM 2006"
+  ],
+  "last": "2026-12-19T12:08:40.522420+00:00",
+  "price": "109.95 EUR",
+  "prios": [
+   "normal"
+  ],
+  "shop": "The Football Temple",
+  "size": "XL",
+  "teuer": false,
+  "title": "Nederland 2006 Thuis Shirt Van Nistelrooy #9 (XL)",
+  "url": "https://thefootballtemple.com/products/nederland-2006-thuis-shirt-van-nistelrooy-9-xl-7819",
+  "via": "direkt",
+  "warum": {
+   "Van Nistelrooy": "Name „van nistelrooy“",
+   "WM 2006": "Team „nederland“, Saison „2006“, Variante „thuis“, mit Flock"
+  },
+  "zustand": "8/10",
+  "zustand_notiz": "Staat van het shirt: 8/10"
  },
  "thefootballtemple.com/products/nederland-2026-thuis-shirt-de-jong-21-xl-7439": {
   "first": "2026-11-21T12:09:42.519003+00:00",
@@ -23006,7 +23106,7 @@
   "labels": [
    "Torres (Fernando)"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "129.95 EUR",
   "prios": [
    "normal"
@@ -23680,7 +23780,7 @@
    "Van Nistelrooy",
    "WM 2006"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "150.00 EUR",
   "prios": [
    "normal"
@@ -27915,7 +28015,7 @@
   "labels": [
    "Henry"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "149.00 EUR",
   "prios": [
    "normal"
@@ -28013,7 +28113,7 @@
   "labels": [
    "Ribéry"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "60.00 EUR",
   "prios": [
    "normal"
@@ -28035,7 +28135,7 @@
   "labels": [
    "Robben"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "125.00 EUR",
   "prios": [
    "normal"
@@ -28426,7 +28526,7 @@
    "Henry",
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "249.99 EUR",
   "prios": [
    "normal"
@@ -30344,7 +30444,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "249.00 EUR",
   "prios": [
    "normal"
@@ -30411,7 +30511,7 @@
   "labels": [
    "Benzema"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "269.00 EUR",
   "prios": [
    "normal"
@@ -30524,7 +30624,7 @@
   "labels": [
    "WM 2006"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "120.00 EUR",
   "prios": [
    "normal"
@@ -30810,7 +30910,7 @@
   "labels": [
    "Kimmich"
   ],
-  "last": "2026-12-19T11:38:37.747326+00:00",
+  "last": "2026-12-19T12:08:40.522420+00:00",
   "price": "69.99 EUR",
   "prios": [
    "normal"
