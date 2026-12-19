@@ -1,6 +1,6 @@
 # Trikot-Tracker
 
-Stand: 19.12.2026 17:51 Uhr (drop), 354 aktuelle Treffer in XL/XXL
+Stand: 19.12.2026 18:08 Uhr (drop), 355 aktuelle Treffer in XL/XXL
 
 ## Thiago (4)
 
@@ -11,10 +11,11 @@ Stand: 19.12.2026 17:51 Uhr (drop), 354 aktuelle Treffer in XL/XXL
 | [2013-14 BAYERN MUNCHEN *THIAGO* SHIRT XL](https://classic-shirts.com/product-eng-321702-2013-14-BAYERN-MUNCHEN-THIAGO-SHIRT-XL.html) | XL | 8/10 | £54.99 | Classic-Shirts | 01.10. |
 | [2019/20 - Bayern Munich - Thiago #6 (2XL)](https://www.vintagefootballarea.com/products/2019-20-bayern-munich-thiago-6-2xl-1) | XXL | Very Good | 79.99 EUR | Vintage Football Area | 01.10. |
 
-## Barça 2008-2013 (33)
+## Barça 2008-2013 (34)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
+| [2009-11 Barcelona Nike Away Shirt *Mint*](https://casualfootballshirts.co.uk/products/2009-11-barcelona-nike-away-shirt-mint) | XL |  | 125.00 GBP | Casual Football Shirts | 19.12. |
 | [Barcelona 2012/2013 Away Shirt (XL)](https://thekitman97.com/products/barcelona-2012-2013-away-shirt-xl) | XL |  | 99.95 EUR | The Kitman 97 | 05.12. |
 | [2009-11 Barcelona Nike Away Shirt *Mint* XL](https://classicfootballkit.co.uk/products/2009-11-barcelona-nike-away-shirt-mint-49334786687323) | XL |  | 125.00 GBP | Classic Football Kit | 30.11. |
 | [FC Barcelona 08/09 Away](https://thosedays.com/listing/fc-barcelona-08-09-away-td-3534) | XXL | Very Good | 134.95 EUR | Those Days | 25.11. |
