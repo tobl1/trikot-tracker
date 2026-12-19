@@ -1,6 +1,6 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 19.12. 15:48 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 19.12. 15:50 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
@@ -70,4 +70,3 @@ Probleme der letzten 30 Tage, zusammengefasst. Stand 19.12. 15:48 Uhr. Wird bei 
 | 20.11. 06:38 | 20.11. 06:38 | 1 | Seitenprüfung | classic-shirts.com: 74 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×71, Verbindung ×3) | full |
 | 20.11. 06:38 | 20.11. 06:38 | 1 | Seitenprüfung | www.topbinzfootballshirts.co.uk: 3 Seite(n) nicht prüfbar (403 ×3) | full |
 | 20.11. 03:24 | 19.11. 21:49 | 2 | Seitenprüfung | classic-shirts.com: 5 Seite(n) nicht prüfbar (Verbindung ×3, übersprungen (Shop nicht erreichbar) ×2) | priority |
-| 19.11. 15:49 | 19.11. 15:49 | 1 | Seitenprüfung | classic-shirts.com: 6 Seite(n) nicht prüfbar (Verbindung ×3, übersprungen (Shop nicht erreichbar) ×3) | priority |

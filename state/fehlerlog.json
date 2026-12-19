@@ -386,16 +386,6 @@
   ],
   "quelle": "Seitenprüfung"
  },
- "Seitenprüfung|classic-shirts.com: 6 Seite(n) nicht prüfbar (Verbindung ×3, übersprungen (Shop nicht erreichbar) ×3)": {
-  "anzahl": 1,
-  "erst": "2026-11-19T14:49:24.530388+00:00",
-  "letzt": "2026-11-19T14:49:24.530388+00:00",
-  "meldung": "classic-shirts.com: 6 Seite(n) nicht prüfbar (Verbindung ×3, übersprungen (Shop nicht erreichbar) ×3)",
-  "modi": [
-   "priority"
-  ],
-  "quelle": "Seitenprüfung"
- },
  "Seitenprüfung|classic-shirts.com: 67 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×64, Verbindung ×3)": {
   "anzahl": 1,
   "erst": "2026-11-27T10:01:58.115694+00:00",
