@@ -1,6 +1,6 @@
 # Trikot-Tracker
 
-Stand: 19.12.2026 13:08 Uhr (drop), 354 aktuelle Treffer in XL/XXL
+Stand: 19.12.2026 13:21 Uhr (drop), 354 aktuelle Treffer in XL/XXL
 
 ## Thiago (4)
 
@@ -385,8 +385,8 @@ Stand: 19.12.2026 13:08 Uhr (drop), 354 aktuelle Treffer in XL/XXL
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
-| [Nederland 2006 Thuis Shirt Van Nistelrooy #9 (XL)](https://thefootballtemple.com/products/nederland-2006-thuis-shirt-van-nistelrooy-9-xl-7819) | XL | 8/10 | 109.95 EUR | The Football Temple | 19.12. |
 | [Nederland 2006 Thuis Shirt Van Nistelrooy #9 (XL)](https://devoetbaltempel.nl/products/nederland-2006-thuis-shirt-van-nistelrooy-9-xl-7819) | XL | 8/10 | 120.00 EUR | Devoetbaltempel | 19.12. |
+| [Nederland 2006 Thuis Shirt Van Nistelrooy #9 (XL)](https://thefootballtemple.com/products/nederland-2006-thuis-shirt-van-nistelrooy-9-xl-7819) | XL | 8/10 | 109.95 EUR | The Football Temple | 19.12. |
 | [HOLLAND 2006-08 HOME SHIRT - V.NISTELROOY 9 - 8/10](https://thesoccerarchive.com/products/holland-2006-08-home-shirt-v-nistelrooy-9-8-10) | XL | 8/10 | 150.00 EUR | The Soccer Archive | 15.12. |
 | [2004/06 Holland Home Football Shirt (XL) Nike #10 V. Nistelrooy](https://casualfootballshirts.co.uk/products/2004-06-holland-home-football-shirt-xl-nike-10-v-nistelrooy) | XL | Excellent | 100.00 GBP | Casual Football Shirts | 04.12. |
 | [2004/06 Holland Home Football Shirt (XL) Nike #10 V. Nistelrooy](https://footballfinery.co.uk/products/2004-06-holland-home-football-shirt-xl-nike-10-v-nistelrooy-ff308396) | XL | Excellent | 122.95 EUR | Football Finery | 04.12. |
@@ -433,8 +433,8 @@ Stand: 19.12.2026 13:08 Uhr (drop), 354 aktuelle Treffer in XL/XXL
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
-| [Nederland 2006 Thuis Shirt Van Nistelrooy #9 (XL)](https://thefootballtemple.com/products/nederland-2006-thuis-shirt-van-nistelrooy-9-xl-7819) | XL | 8/10 | 109.95 EUR | The Football Temple | 19.12. |
 | [Nederland 2006 Thuis Shirt Van Nistelrooy #9 (XL)](https://devoetbaltempel.nl/products/nederland-2006-thuis-shirt-van-nistelrooy-9-xl-7819) | XL | 8/10 | 120.00 EUR | Devoetbaltempel | 19.12. |
+| [Nederland 2006 Thuis Shirt Van Nistelrooy #9 (XL)](https://thefootballtemple.com/products/nederland-2006-thuis-shirt-van-nistelrooy-9-xl-7819) | XL | 8/10 | 109.95 EUR | The Football Temple | 19.12. |
 | [Maillot Adidas Football Allemagne Home Vintage LAHM 2006/07 - XL](https://www.lineupvintageshop.com/product-page/maillot-adidas-football-allemagne-home-vintage-lahm-2006-07) | XL |  | 135.0 EUR | Lineup Vintage | 18.12. |
 | [Maglia ITALIA CANNAVARO XL Home 2006](https://www.arsijstore.com/prodotti/nazionale/europa/italia/maglia-italia-cannavaro-xl-home-2006/) | XL |  | 99.99 EUR | Arsij Store | 17.12. |
 | [2006/08 - Pays-Bas #10 (2XL)](https://www.vintagefootballarea.com/products/2006-08-pays-bas-10-2xl-1) | XXL |  | 64.99 EUR | Vintage Football Area | 17.12. |
