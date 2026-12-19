@@ -1,6 +1,6 @@
 # Trikot-Tracker
 
-Stand: 19.12.2026 10:51 Uhr (drop), 350 aktuelle Treffer in XL/XXL
+Stand: 19.12.2026 11:09 Uhr (drop), 351 aktuelle Treffer in XL/XXL
 
 ## Thiago (4)
 
@@ -284,10 +284,11 @@ Stand: 19.12.2026 10:51 Uhr (drop), 350 aktuelle Treffer in XL/XXL
 | [2010-11 CLUB BRUGGE *PERISIC* SHIRT XL](https://classic-shirts.com/product-eng-388115-2010-11-CLUB-BRUGGE-PERISIC-SHIRT-XL.html?query_id=4) | XL | 7/10 | £49.99 | Classic-Shirts | 02.12. |
 | [2010/11 Club Brugge Home Football Shirt Perišić #44 (XL)](https://classic11.com/products/2010-11-club-brugge-home-football-shirt-perisic-44-xl) | XL | 9/10 | 146.95 EUR | Classic11 | 01.10. |
 
-## Ribéry (29)
+## Ribéry (30)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
+| [FC Bayern München – Bundesliga – Franck Ribéry #7 – Auswärtstrikot – 2007/08 – Gr. XL](https://www.mrskully.de/product/25300964/fc-bayern-muenchen-bundesliga-franck-ribery-7-auswaertstrikot-2007-08-gr-xl) | XL |  | 139,95 € | Mr.Skully | 19.12. |
 | [Bayern München 2017/18 Home Shirt L/S - Ribery #7 (XL)](https://secondhalfstore.com/products/bayern-munchen-2017-18-home-shirt-l-s-ribery-7-xl) | XL |  | 94.95 EUR | Secondhalf | 13.12. |
 | [Maglia BAYERN MONACO RIBERY XXL Third 2017/18](https://www.arsijstore.com/prodotti/bundesliga/bayern-monaco/maglia-bayern-monaco-ribery-xxl-third-2017-18/) | XXL |  | 79.99 EUR | Arsij Store | 09.12. |
 | [Bayern München 07/08 Franck Ribery](https://www.kitts.de/l/6b073827-6e70-4c1b-83b8-c828d6359fa2) | XL | 8.5/10 | 119.31 EUR | kitts.de | 04.12. |
