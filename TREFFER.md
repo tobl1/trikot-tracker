@@ -1,6 +1,6 @@
 # Trikot-Tracker
 
-Stand: 19.12.2026 06:37 Uhr (full), 350 aktuelle Treffer in XL/XXL
+Stand: 19.12.2026 09:08 Uhr (drop), 350 aktuelle Treffer in XL/XXL
 
 ## Thiago (4)
 

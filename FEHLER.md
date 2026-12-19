@@ -1,14 +1,14 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 19.12. 06:32 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 19.12. 09:08 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
 | 19.12. 06:32 | 15.11. 15:47 | 47 | Classic Football Shirts | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | priority, full |
+| 19.12. 06:32 | 19.12. 06:32 | 1 | Cult Kits | Bestandseinbruch: 2555 statt 5552 Produkte (2. Gesamt-Run in Folge), Abruffehler? | full |
 | 19.12. 06:32 | 05.10. 06:46 | 78 | Football Legends Kits | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | full |
 | 19.12. 06:32 | 17.12. 06:33 | 3 | Kultkits | keine Produkte erhalten (HTTP 503 ×84) | full |
 | 19.12. 06:32 | 10.11. 06:45 | 42 | Seitenprüfung | www.classicfootballcollectibles.com: 1 Seite(n) nicht prüfbar (403 ×1) | full |
-| 19.12. 06:32 | 19.12. 06:32 | 1 | Cult Kits | Bestandseinbruch: 2555 statt 5552 Produkte (2. Gesamt-Run in Folge), Abruffehler? | full |
 | 18.12. 12:38 | 10.10. 18:38 | 6 | The Kitman 97 | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 18.12. 09:39 | 09.11. 09:38 | 585 | 1Klopp Shop | SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau | drop |
 | 18.12. 09:39 | 27.11. 09:39 | 314 | Vintage Kit Co | SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C | drop |
