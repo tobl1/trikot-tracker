@@ -2866,33 +2866,6 @@
   "zustand": "8/10",
   "zustand_notiz": "CONDITION: 8/10 DESCRIPTION: LITTLE PULLS, NAME TAG CODE: EH6105"
  },
- "classic-shirts.com/product-eng-358267-2022-23-liverpool-shirt-xxl.html": {
-  "first": "2026-10-04T04:38:13.554139+00:00",
-  "geprueft": "2026-10-19T04:33:28.655394+00:00",
-  "image": "https://classic-shirts.com/hpeciai/cf4a74088b1fc923c237ad8751a27e94/pol_il_2022-23-LIVERPOOL-KOSZULKA-XXL-358267.jpg",
-  "labels": [
-   "Liverpool Third 2022/23"
-  ],
-  "last": "2026-10-20T13:48:31.293880+00:00",
-  "price": "£49.99",
-  "prios": [
-   "hoch"
-  ],
-  "pruef_v": 2,
-  "pruefen": true,
-  "shop": "Classic-Shirts",
-  "size": "XXL",
-  "teuer": false,
-  "title": "2022-23 LIVERPOOL SHIRT XXL",
-  "url": "https://classic-shirts.com/product-eng-358267-2022-23-LIVERPOOL-SHIRT-XXL.html",
-  "via": "direkt",
-  "warum": {
-   "Liverpool Third 2022/23": "Artikelcode DM1835-377"
-  },
-  "weg": "2026-10-21T04:35:38.474740+00:00",
-  "zustand": "9/10",
-  "zustand_notiz": "CONDITION: 9/10 DESCRIPTION: SPONSOR: STANDARD CHARTERED CODE: DM1835-377"
- },
  "classic-shirts.com/product-eng-358465-2010-12-liverpool-torres-shirt-xxl.html": {
   "first": "2026-09-30T22:29:38.239492+00:00",
   "geprueft": "2026-12-18T05:32:44.509803+00:00",
@@ -11890,7 +11863,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T13:20:59.925329+00:00",
+  "last": "2026-12-19T13:50:49.575997+00:00",
   "preis_runter": {
    "prozent": 31,
    "von": "230.00 EUR",
@@ -11919,7 +11892,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T13:20:59.925329+00:00",
+  "last": "2026-12-19T13:50:49.575997+00:00",
   "preis_runter": {
    "prozent": 31,
    "von": "222.00 EUR",
@@ -11975,7 +11948,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T13:38:35.898354+00:00",
+  "last": "2026-12-19T13:50:49.575997+00:00",
   "price": "153.00 EUR",
   "prios": [
    "normal"
@@ -12000,7 +11973,7 @@
    "Van Nistelrooy",
    "WM 2006"
   ],
-  "last": "2026-12-19T13:20:59.925329+00:00",
+  "last": "2026-12-19T13:50:49.575997+00:00",
   "price": "120.00 EUR",
   "prios": [
    "normal"
@@ -22936,7 +22909,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T13:20:59.925329+00:00",
+  "last": "2026-12-19T13:50:49.575997+00:00",
   "price": "144.95 EUR",
   "prios": [
    "normal"
@@ -22960,7 +22933,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T13:20:59.925329+00:00",
+  "last": "2026-12-19T13:50:49.575997+00:00",
   "price": "139.95 EUR",
   "prios": [
    "normal"
@@ -23008,7 +22981,7 @@
   "labels": [
    "Nike Total 90 (2004-06)"
   ],
-  "last": "2026-12-19T13:38:35.898354+00:00",
+  "last": "2026-12-19T13:50:49.575997+00:00",
   "price": "139.95 EUR",
   "prios": [
    "normal"
@@ -23033,7 +23006,7 @@
    "Van Nistelrooy",
    "WM 2006"
   ],
-  "last": "2026-12-19T13:20:59.925329+00:00",
+  "last": "2026-12-19T13:50:49.575997+00:00",
   "price": "109.95 EUR",
   "prios": [
    "normal"
