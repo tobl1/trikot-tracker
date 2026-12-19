@@ -1,10 +1,10 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 19.12. 09:44 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 19.12. 09:48 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
-| 19.12. 06:32 | 15.11. 15:47 | 47 | Classic Football Shirts | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | priority, full |
+| 19.12. 09:48 | 15.11. 15:47 | 48 | Classic Football Shirts | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | priority, full |
 | 19.12. 06:32 | 19.12. 06:32 | 1 | Cult Kits | Bestandseinbruch: 2555 statt 5552 Produkte (2. Gesamt-Run in Folge), Abruffehler? | full |
 | 19.12. 06:32 | 05.10. 06:46 | 78 | Football Legends Kits | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | full |
 | 19.12. 06:32 | 17.12. 06:33 | 3 | Kultkits | keine Produkte erhalten (HTTP 503 ×84) | full |
