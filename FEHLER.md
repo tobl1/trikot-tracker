@@ -1,10 +1,10 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 26.12. 15:38 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 26.12. 15:48 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
-| 26.12. 09:48 | 15.11. 15:47 | 77 | Classic Football Shirts | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | priority, full |
+| 26.12. 15:48 | 15.11. 15:47 | 78 | Classic Football Shirts | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | priority, full |
 | 26.12. 06:55 | 17.12. 06:33 | 4 | 3kots | keine Produkte erhalten | full |
 | 26.12. 06:55 | 05.10. 06:46 | 85 | Football Legends Kits | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | full |
 | 26.12. 06:55 | 27.11. 06:39 | 8 | Kick and Rush | keine Produkte erhalten | full |

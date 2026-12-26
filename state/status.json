@@ -2019,12 +2019,6 @@
  },
  "laeufe": [
   {
-   "modus": "radar",
-   "neu": 0,
-   "still": 0,
-   "zeit": "2026-12-18T11:38:35.288876+00:00"
-  },
-  {
    "modus": "drop",
    "neu": 0,
    "still": 0,
@@ -4417,14 +4411,22 @@
    "neu": 0,
    "still": 0,
    "zeit": "2026-12-26T14:38:43.969260+00:00"
+  },
+  {
+   "modus": "priority",
+   "neu": 1,
+   "still": 0,
+   "zeit": "2026-12-26T14:48:20.470292+00:00"
   }
  ],
  "last_full": "2026-12-26T05:55:27.062137+00:00",
  "last_run": {
-  "mode": "drop",
-  "time": "2026-12-26T14:38:43.969260+00:00"
+  "mode": "priority",
+  "time": "2026-12-26T14:48:20.470292+00:00"
  },
- "netzfehler": [],
+ "netzfehler": [
+  "Classic-Shirts"
+ ],
  "platforms": {
   "https://1kloppshop.com": "shopify",
   "https://2ndseasonkits.ch": "shopify",

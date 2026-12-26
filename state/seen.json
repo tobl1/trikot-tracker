@@ -16912,7 +16912,7 @@
   "labels": [
    "Barça 2008-2013"
   ],
-  "last": "2026-12-26T08:48:18.717720+00:00",
+  "last": "2026-12-26T14:48:20.470292+00:00",
   "preis_runter": {
    "prozent": 20,
    "von": "400.00 PLN",
@@ -21081,6 +21081,57 @@
   },
   "zustand": "9/10",
   "zustand_notiz": "Zustand: 9/10 Beflockung: #9 Ronaldo"
+ },
+ "kitts.de/l/6b1419a2-ab88-43db-b37d-4f16fc135d87": {
+  "first": "2026-12-26T14:48:20.470292+00:00",
+  "geprueft": "2026-12-26T14:48:20.470292+00:00",
+  "image": "https://sharetribe.imgix.net/68778918-52f1-4e1e-8ae8-b0116e399c97/6b141955-6d7e-4d14-b2d0-b069c5d9a5d9?auto=format&fit=clip&h=750&w=750&s=ddd15845ea84c1c814dd27816e6f7a5a",
+  "labels": [
+   "Thiago"
+  ],
+  "last": "2026-12-26T14:48:20.470292+00:00",
+  "price": "80.21 EUR",
+  "prios": [
+   "hoch"
+  ],
+  "pruef_v": 2,
+  "shop": "kitts.de",
+  "size": "XL",
+  "teuer": false,
+  "title": "Bayern München 13/14 Thiago",
+  "url": "https://www.kitts.de/l/6b1419a2-ab88-43db-b37d-4f16fc135d87",
+  "verkauft": "2026-12-26T14:48:20.470292+00:00",
+  "via": "fyj",
+  "warum": {
+   "Thiago": "Name „thiago“, Team „bayern“"
+  },
+  "zustand": "Excellent",
+  "zustand_notiz": "Zustand: Sehr gut"
+ },
+ "kitts.de/l/6b1fe7b2-445d-47eb-ae84-46b8f8b49062": {
+  "first": "2026-12-26T14:48:20.470292+00:00",
+  "geprueft": "2026-12-26T14:48:20.470292+00:00",
+  "image": "https://sharetribe.imgix.net/68778918-52f1-4e1e-8ae8-b0116e399c97/6b1fe755-a5c3-4cde-9bbb-4b1ed88bc857?auto=format&fit=clip&h=750&w=750&s=44f7341ca91244171fe62f090d77ec8f",
+  "labels": [
+   "Thiago"
+  ],
+  "last": "2026-12-26T14:48:20.470292+00:00",
+  "price": "84.49 EUR",
+  "prios": [
+   "hoch"
+  ],
+  "pruef_v": 2,
+  "shop": "kitts.de",
+  "size": "XXL",
+  "teuer": false,
+  "title": "Bayern München 17/18 Thiago",
+  "url": "https://www.kitts.de/l/6b1fe7b2-445d-47eb-ae84-46b8f8b49062",
+  "via": "fyj",
+  "warum": {
+   "Thiago": "Name „thiago“, Team „bayern“"
+  },
+  "zustand": "9/10",
+  "zustand_notiz": "Zustand : 9/10 Alle Trikots werden auf ihre Authentizität geprüft und dementsprechend sind alle Trikots die zum Verkauf stehen, 100% Original! Beste Grüße Der …"
  },
  "kultkits.de/arsenal-trikot-auswaerts-henry-xl/sw11216": {
   "first": "2026-11-25T05:39:22.845023+00:00",

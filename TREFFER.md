@@ -1,11 +1,12 @@
 # Trikot-Tracker
 
-Stand: 26.12.2026 15:38 Uhr (drop), 361 aktuelle Treffer in XL/XXL
+Stand: 26.12.2026 15:48 Uhr (priority), 362 aktuelle Treffer in XL/XXL
 
-## Thiago (4)
+## Thiago (5)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
+| [Bayern München 17/18 Thiago](https://www.kitts.de/l/6b1fe7b2-445d-47eb-ae84-46b8f8b49062) | XXL | 9/10 | 84.49 EUR | kitts.de | 26.12. |
 | [2011-13 FC Barcelona Auswärtstrikot XL Thiago](https://www.089kits.de/product-page/2011-13-fc-barcelona-auswärtstrikot-xl-thiago) | XL |  | 79.99 EUR | 089 Kits | 28.11. |
 | [Adidas FC Bayern München Thiago Trikot rot Größe XXL 2017 2018](https://jerseyshermanos.com/products/adidas-fc-bayern-munchen-thiago-trikot-rot-grosse-xxl-2017-2018) | XXL | 9/10 | 69.00 EUR | Jerseys Hermanos | 01.11. |
 | [2013-14 BAYERN MUNCHEN *THIAGO* SHIRT XL](https://classic-shirts.com/product-eng-321702-2013-14-BAYERN-MUNCHEN-THIAGO-SHIRT-XL.html) | XL | 8/10 | £54.99 | Classic-Shirts | 01.10. |
