@@ -1,0 +1,660 @@
+{
+ "1Klopp Shop|SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by S": {
+  "anzahl": 41,
+  "erst": "2026-11-10T05:45:30.086565+00:00",
+  "letzt": "2026-12-18T05:32:44.509803+00:00",
+  "meldung": "SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by S",
+  "modi": [
+   "full"
+  ],
+  "quelle": "1Klopp Shop"
+ },
+ "1Klopp Shop|SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau": {
+  "anzahl": 585,
+  "erst": "2026-11-09T08:38:30.001435+00:00",
+  "letzt": "2026-12-18T08:39:30.875182+00:00",
+  "meldung": "SSLError: HTTPSConnectionPool(host='1kloppshop.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (Cau",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "1Klopp Shop"
+ },
+ "3kots|keine Produkte erhalten": {
+  "anzahl": 4,
+  "erst": "2026-12-17T05:33:05.157535+00:00",
+  "letzt": "2026-12-26T05:55:27.062137+00:00",
+  "meldung": "keine Produkte erhalten",
+  "modi": [
+   "full"
+  ],
+  "quelle": "3kots"
+ },
+ "App-Push|Abo erloschen und ausgetragen, in der App unter Einstellungen neu aktivieren": {
+  "anzahl": 3,
+  "erst": "2026-12-14T05:41:01.949055+00:00",
+  "letzt": "2026-12-14T16:11:48.574156+00:00",
+  "meldung": "Abo erloschen und ausgetragen, in der App unter Einstellungen neu aktivieren",
+  "modi": [
+   "senden"
+  ],
+  "quelle": "App-Push"
+ },
+ "Arsij Store|ReadTimeout: HTTPSConnectionPool(host='www.arsijstore.com', port=443): Read timed out. (read timeout=25)": {
+  "anzahl": 2,
+  "erst": "2026-12-15T21:39:19.897775+00:00",
+  "letzt": "2026-12-15T22:09:21.239469+00:00",
+  "meldung": "ReadTimeout: HTTPSConnectionPool(host='www.arsijstore.com', port=443): Read timed out. (read timeout=25)",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Arsij Store"
+ },
+ "Classic Football Shirts|gesperrt (HTTP 403), blockt vermutlich Server-Adressen": {
+  "anzahl": 76,
+  "erst": "2026-11-15T14:47:58.000997+00:00",
+  "letzt": "2026-12-26T05:55:27.062137+00:00",
+  "meldung": "gesperrt (HTTP 403), blockt vermutlich Server-Adressen",
+  "modi": [
+   "priority",
+   "full"
+  ],
+  "quelle": "Classic Football Shirts"
+ },
+ "Classic-Shirts|ConnectTimeout: HTTPSConnectionPool(host='classic-shirts.com', port=443): Max retries exceeded with url: /search.php?text=thiago&counter": {
+  "anzahl": 1,
+  "erst": "2026-12-20T05:44:19.173670+00:00",
+  "letzt": "2026-12-20T05:44:19.173670+00:00",
+  "meldung": "ConnectTimeout: HTTPSConnectionPool(host='classic-shirts.com', port=443): Max retries exceeded with url: /search.php?text=thiago&counter",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Classic-Shirts"
+ },
+ "Cult Kits|Bestandseinbruch: 2555 statt 5552 Produkte (1. Gesamt-Run in Folge), Abruffehler?": {
+  "anzahl": 1,
+  "erst": "2026-12-18T05:32:44.509803+00:00",
+  "letzt": "2026-12-18T05:32:44.509803+00:00",
+  "meldung": "Bestandseinbruch: 2555 statt 5552 Produkte (1. Gesamt-Run in Folge), Abruffehler?",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Cult Kits"
+ },
+ "Cult Kits|Bestandseinbruch: 2555 statt 5552 Produkte (2. Gesamt-Run in Folge), Abruffehler?": {
+  "anzahl": 1,
+  "erst": "2026-12-19T05:32:07.748831+00:00",
+  "letzt": "2026-12-19T05:32:07.748831+00:00",
+  "meldung": "Bestandseinbruch: 2555 statt 5552 Produkte (2. Gesamt-Run in Folge), Abruffehler?",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Cult Kits"
+ },
+ "First 11 Shirts|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 14,
+  "erst": "2026-10-08T16:38:01.980611+00:00",
+  "letzt": "2026-12-23T17:38:51.515087+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "First 11 Shirts"
+ },
+ "Football & Vintage Amsterdam|unvollständig, Abruf brach nach 100 Produkten ab (HTTP 403)": {
+  "anzahl": 2,
+  "erst": "2026-12-24T05:57:12.328326+00:00",
+  "letzt": "2026-12-25T05:55:43.192021+00:00",
+  "meldung": "unvollständig, Abruf brach nach 100 Produkten ab (HTTP 403)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Football & Vintage Amsterdam"
+ },
+ "Football Finds|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 1,
+  "erst": "2026-12-17T16:09:23.814545+00:00",
+  "letzt": "2026-12-17T16:09:23.814545+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Football Finds"
+ },
+ "Football Legends Kits|gesperrt (HTTP 403), blockt vermutlich Server-Adressen": {
+  "anzahl": 85,
+  "erst": "2026-10-05T04:46:05.303906+00:00",
+  "letzt": "2026-12-26T05:55:27.062137+00:00",
+  "meldung": "gesperrt (HTTP 403), blockt vermutlich Server-Adressen",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Football Legends Kits"
+ },
+ "Football Second Hand|SSLError: HTTPSConnectionPool(host='footballsecondhand.com', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/produc": {
+  "anzahl": 1,
+  "erst": "2026-12-01T19:39:38.278552+00:00",
+  "letzt": "2026-12-01T19:39:38.278552+00:00",
+  "meldung": "SSLError: HTTPSConnectionPool(host='footballsecondhand.com', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/produc",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Football Second Hand"
+ },
+ "Football Thrift Shop|ConnectionError: HTTPSConnectionPool(host='footballthrift.shop', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?": {
+  "anzahl": 1,
+  "erst": "2026-12-09T14:54:24.885389+00:00",
+  "letzt": "2026-12-09T14:54:24.885389+00:00",
+  "meldung": "ConnectionError: HTTPSConnectionPool(host='footballthrift.shop', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Football Thrift Shop"
+ },
+ "Football Thrift Shop|gesperrt (HTTP 403), blockt vermutlich Server-Adressen": {
+  "anzahl": 35,
+  "erst": "2026-10-21T11:38:07.764571+00:00",
+  "letzt": "2026-12-02T19:39:31.284730+00:00",
+  "meldung": "gesperrt (HTTP 403), blockt vermutlich Server-Adressen",
+  "modi": [
+   "drop",
+   "full"
+  ],
+  "quelle": "Football Thrift Shop"
+ },
+ "Football Trikots Berlin|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 1,
+  "erst": "2026-11-27T15:24:38.431261+00:00",
+  "letzt": "2026-11-27T15:24:38.431261+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Football Trikots Berlin"
+ },
+ "Het Shirthuis|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 7,
+  "erst": "2026-10-09T09:08:03.819185+00:00",
+  "letzt": "2026-12-25T17:38:36.008817+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Het Shirthuis"
+ },
+ "Kick It Vintage|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 17,
+  "erst": "2026-10-05T04:46:05.303906+00:00",
+  "letzt": "2026-12-11T13:09:33.738387+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "full",
+   "drop",
+   "priority"
+  ],
+  "quelle": "Kick It Vintage"
+ },
+ "Kick and Rush|keine Produkte erhalten": {
+  "anzahl": 8,
+  "erst": "2026-11-27T05:39:01.232109+00:00",
+  "letzt": "2026-12-26T05:55:27.062137+00:00",
+  "meldung": "keine Produkte erhalten",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Kick and Rush"
+ },
+ "Kickoff Vintage|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 12,
+  "erst": "2026-10-08T14:08:06.218188+00:00",
+  "letzt": "2026-12-23T17:38:51.515087+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Kickoff Vintage"
+ },
+ "Kultkits|keine Produkte erhalten (HTTP 503 ×84)": {
+  "anzahl": 5,
+  "erst": "2026-12-17T05:33:05.157535+00:00",
+  "letzt": "2026-12-21T05:44:11.349197+00:00",
+  "meldung": "keine Produkte erhalten (HTTP 503 ×84)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Kultkits"
+ },
+ "Legacy Football Shirts|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 3,
+  "erst": "2026-11-14T15:38:25.293953+00:00",
+  "letzt": "2026-11-29T14:39:22.512374+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Legacy Football Shirts"
+ },
+ "Legit Football Shirts|ConnectionError: HTTPSConnectionPool(host='legitfootballshirts.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Ca": {
+  "anzahl": 4,
+  "erst": "2026-12-17T05:33:05.157535+00:00",
+  "letzt": "2026-12-21T05:44:11.349197+00:00",
+  "meldung": "ConnectionError: HTTPSConnectionPool(host='legitfootballshirts.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Ca",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Legit Football Shirts"
+ },
+ "Legit Football Shirts|gesperrt (HTTP 403), blockt vermutlich Server-Adressen": {
+  "anzahl": 2,
+  "erst": "2026-12-14T05:34:50.932587+00:00",
+  "letzt": "2026-12-16T05:32:10.068219+00:00",
+  "meldung": "gesperrt (HTTP 403), blockt vermutlich Server-Adressen",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Legit Football Shirts"
+ },
+ "Nostalgic Football Shirts|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 4,
+  "erst": "2026-10-17T08:38:03.140057+00:00",
+  "letzt": "2026-12-12T09:39:26.337863+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Nostalgic Football Shirts"
+ },
+ "Oh Calcio|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 1,
+  "erst": "2026-12-06T17:09:24.988563+00:00",
+  "letzt": "2026-12-06T17:09:24.988563+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Oh Calcio"
+ },
+ "RB-Jerseys|ConnectionError: HTTPSConnectionPool(host='www.rb-jerseys.com', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?p": {
+  "anzahl": 20,
+  "erst": "2026-10-04T14:04:46.327261+00:00",
+  "letzt": "2026-12-12T15:39:17.433289+00:00",
+  "meldung": "ConnectionError: HTTPSConnectionPool(host='www.rb-jerseys.com', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?p",
+  "modi": [
+   "priority",
+   "drop"
+  ],
+  "quelle": "RB-Jerseys"
+ },
+ "RB-Jerseys|keine Produkte erhalten (HTTP 503 ×4)": {
+  "anzahl": 1,
+  "erst": "2026-12-02T05:36:25.410986+00:00",
+  "letzt": "2026-12-02T05:36:25.410986+00:00",
+  "meldung": "keine Produkte erhalten (HTTP 503 ×4)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "RB-Jerseys"
+ },
+ "Seitenprüfung|44trikots.com: 1 Seite(n) nicht prüfbar (404 ×1)": {
+  "anzahl": 1,
+  "erst": "2026-12-09T05:43:28.789815+00:00",
+  "letzt": "2026-12-09T05:43:28.789815+00:00",
+  "meldung": "44trikots.com: 1 Seite(n) nicht prüfbar (404 ×1)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|classic-shirts.com: 1 Seite(n) nicht prüfbar (404 ×1)": {
+  "anzahl": 1,
+  "erst": "2026-12-20T09:08:33.655326+00:00",
+  "letzt": "2026-12-20T09:08:33.655326+00:00",
+  "meldung": "classic-shirts.com: 1 Seite(n) nicht prüfbar (404 ×1)",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|classic-shirts.com: 1 Seite(n) nicht prüfbar (Verbindung ×1)": {
+  "anzahl": 5,
+  "erst": "2026-12-10T14:49:48.415885+00:00",
+  "letzt": "2026-12-14T20:48:54.850985+00:00",
+  "meldung": "classic-shirts.com: 1 Seite(n) nicht prüfbar (Verbindung ×1)",
+  "modi": [
+   "priority",
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|classic-shirts.com: 120 Seite(n) nicht prüfbar (404 ×120)": {
+  "anzahl": 1,
+  "erst": "2026-12-21T05:44:11.349197+00:00",
+  "letzt": "2026-12-21T05:44:11.349197+00:00",
+  "meldung": "classic-shirts.com: 120 Seite(n) nicht prüfbar (404 ×120)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|classic-shirts.com: 18 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×15, Verbindung ×3)": {
+  "anzahl": 1,
+  "erst": "2026-12-12T08:48:43.233328+00:00",
+  "letzt": "2026-12-12T08:48:43.233328+00:00",
+  "meldung": "classic-shirts.com: 18 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×15, Verbindung ×3)",
+  "modi": [
+   "priority"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|classic-shirts.com: 20 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×17, Verbindung ×3)": {
+  "anzahl": 6,
+  "erst": "2026-12-12T14:49:14.244628+00:00",
+  "letzt": "2026-12-20T14:49:16.750135+00:00",
+  "meldung": "classic-shirts.com: 20 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×17, Verbindung ×3)",
+  "modi": [
+   "priority"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|classic-shirts.com: 21 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×18, Verbindung ×3)": {
+  "anzahl": 1,
+  "erst": "2026-12-20T08:49:13.363085+00:00",
+  "letzt": "2026-12-20T08:49:13.363085+00:00",
+  "meldung": "classic-shirts.com: 21 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×18, Verbindung ×3)",
+  "modi": [
+   "priority"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|classic-shirts.com: 3 Seite(n) nicht prüfbar (Verbindung ×3)": {
+  "anzahl": 11,
+  "erst": "2026-12-02T05:36:25.410986+00:00",
+  "letzt": "2026-12-23T08:55:45.955787+00:00",
+  "meldung": "classic-shirts.com: 3 Seite(n) nicht prüfbar (Verbindung ×3)",
+  "modi": [
+   "full",
+   "priority"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|classic-shirts.com: 6 Seite(n) nicht prüfbar (Verbindung ×3, übersprungen (Shop nicht erreichbar) ×3)": {
+  "anzahl": 2,
+  "erst": "2026-12-22T05:43:37.431107+00:00",
+  "letzt": "2026-12-23T05:43:38.325647+00:00",
+  "meldung": "classic-shirts.com: 6 Seite(n) nicht prüfbar (Verbindung ×3, übersprungen (Shop nicht erreichbar) ×3)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|classic-shirts.com: 67 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×64, Verbindung ×3)": {
+  "anzahl": 1,
+  "erst": "2026-11-27T10:01:58.115694+00:00",
+  "letzt": "2026-11-27T10:01:58.115694+00:00",
+  "meldung": "classic-shirts.com: 67 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×64, Verbindung ×3)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|www.classicfootballcollectibles.com: 1 Seite(n) nicht prüfbar (403 ×1)": {
+  "anzahl": 49,
+  "erst": "2026-11-10T05:45:30.086565+00:00",
+  "letzt": "2026-12-26T05:55:27.062137+00:00",
+  "meldung": "www.classicfootballcollectibles.com: 1 Seite(n) nicht prüfbar (403 ×1)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|www.kitts.de: 1 Seite(n) nicht prüfbar (404 ×1)": {
+  "anzahl": 5,
+  "erst": "2026-11-30T05:36:01.853752+00:00",
+  "letzt": "2026-12-15T05:31:30.205303+00:00",
+  "meldung": "www.kitts.de: 1 Seite(n) nicht prüfbar (404 ×1)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|www.kitts.de: 3 Seite(n) nicht prüfbar (404 ×3)": {
+  "anzahl": 1,
+  "erst": "2026-12-21T05:44:11.349197+00:00",
+  "letzt": "2026-12-21T05:44:11.349197+00:00",
+  "meldung": "www.kitts.de: 3 Seite(n) nicht prüfbar (404 ×3)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|www.kitts.de: 4 Seite(n) nicht prüfbar (404 ×4)": {
+  "anzahl": 1,
+  "erst": "2026-12-18T05:32:44.509803+00:00",
+  "letzt": "2026-12-18T05:32:44.509803+00:00",
+  "meldung": "www.kitts.de: 4 Seite(n) nicht prüfbar (404 ×4)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|www.topbinzfootballshirts.co.uk: 21 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×18, 403 ×3)": {
+  "anzahl": 1,
+  "erst": "2026-12-02T05:36:25.410986+00:00",
+  "letzt": "2026-12-02T05:36:25.410986+00:00",
+  "meldung": "www.topbinzfootballshirts.co.uk: 21 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×18, 403 ×3)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|www.topbinzfootballshirts.co.uk: 24 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×21, 403 ×3)": {
+  "anzahl": 2,
+  "erst": "2026-12-24T05:57:12.328326+00:00",
+  "letzt": "2026-12-25T05:55:43.192021+00:00",
+  "meldung": "www.topbinzfootballshirts.co.uk: 24 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×21, 403 ×3)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|www.topbinzfootballshirts.co.uk: 25 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×22, 403 ×3)": {
+  "anzahl": 8,
+  "erst": "2026-12-06T05:35:36.511544+00:00",
+  "letzt": "2026-12-13T05:34:20.738849+00:00",
+  "meldung": "www.topbinzfootballshirts.co.uk: 25 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×22, 403 ×3)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|www.topbinzfootballshirts.co.uk: 26 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×23, 403 ×3)": {
+  "anzahl": 2,
+  "erst": "2026-11-27T10:01:58.115694+00:00",
+  "letzt": "2026-11-28T05:36:18.926537+00:00",
+  "meldung": "www.topbinzfootballshirts.co.uk: 26 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×23, 403 ×3)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Seitenprüfung|www.topbinzfootballshirts.co.uk: 4 Seite(n) nicht prüfbar (403 ×3, übersprungen (Shop nicht erreichbar) ×1)": {
+  "anzahl": 2,
+  "erst": "2026-12-04T05:35:33.442229+00:00",
+  "letzt": "2026-12-05T05:35:53.388605+00:00",
+  "meldung": "www.topbinzfootballshirts.co.uk: 4 Seite(n) nicht prüfbar (403 ×3, übersprungen (Shop nicht erreichbar) ×1)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Seitenprüfung"
+ },
+ "Squadra Football|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 1,
+  "erst": "2026-12-23T16:39:04.661782+00:00",
+  "letzt": "2026-12-23T16:39:04.661782+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Squadra Football"
+ },
+ "Studio Football Shirts|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 3,
+  "erst": "2026-11-04T16:38:20.353339+00:00",
+  "letzt": "2026-12-22T14:38:48.859908+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop",
+   "full"
+  ],
+  "quelle": "Studio Football Shirts"
+ },
+ "The 12th Man Retro|Bestandseinbruch: 632 statt 1272 Produkte (1. Gesamt-Run in Folge), Abruffehler?": {
+  "anzahl": 1,
+  "erst": "2026-12-11T05:37:34.850345+00:00",
+  "letzt": "2026-12-11T05:37:34.850345+00:00",
+  "meldung": "Bestandseinbruch: 632 statt 1272 Produkte (1. Gesamt-Run in Folge), Abruffehler?",
+  "modi": [
+   "full"
+  ],
+  "quelle": "The 12th Man Retro"
+ },
+ "The 12th Man Retro|Bestandseinbruch: 632 statt 1272 Produkte (2. Gesamt-Run in Folge), Abruffehler?": {
+  "anzahl": 1,
+  "erst": "2026-12-12T05:34:20.621176+00:00",
+  "letzt": "2026-12-12T05:34:20.621176+00:00",
+  "meldung": "Bestandseinbruch: 632 statt 1272 Produkte (2. Gesamt-Run in Folge), Abruffehler?",
+  "modi": [
+   "full"
+  ],
+  "quelle": "The 12th Man Retro"
+ },
+ "The Kitman 97|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 7,
+  "erst": "2026-10-10T16:38:01.864284+00:00",
+  "letzt": "2026-12-24T21:08:36.475528+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "The Kitman 97"
+ },
+ "The Third Kit|keine Produkte erhalten (HTTP 202 ×4)": {
+  "anzahl": 22,
+  "erst": "2026-10-09T04:34:41.668090+00:00",
+  "letzt": "2026-12-18T05:32:44.509803+00:00",
+  "meldung": "keine Produkte erhalten (HTTP 202 ×4)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "The Third Kit"
+ },
+ "The Third Kit|unvollständig, 15x gedrosselt (HTTP 429)": {
+  "anzahl": 6,
+  "erst": "2026-12-06T20:57:55.624013+00:00",
+  "letzt": "2026-12-09T08:57:59.916824+00:00",
+  "meldung": "unvollständig, 15x gedrosselt (HTTP 429)",
+  "modi": [
+   "priority"
+  ],
+  "quelle": "The Third Kit"
+ },
+ "The Third Kit|unvollständig, 1x gedrosselt (HTTP 429)": {
+  "anzahl": 60,
+  "erst": "2026-12-06T17:09:24.988563+00:00",
+  "letzt": "2026-12-09T12:24:42.083158+00:00",
+  "meldung": "unvollständig, 1x gedrosselt (HTTP 429)",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "The Third Kit"
+ },
+ "The Third Kit|unvollständig, 4x gedrosselt (HTTP 429)": {
+  "anzahl": 3,
+  "erst": "2026-12-07T05:43:22.153317+00:00",
+  "letzt": "2026-12-09T05:43:28.789815+00:00",
+  "meldung": "unvollständig, 4x gedrosselt (HTTP 429)",
+  "modi": [
+   "full"
+  ],
+  "quelle": "The Third Kit"
+ },
+ "Those Days|Bestandseinbruch: 24 statt 1881 Produkte (1. Gesamt-Run in Folge), Abruffehler?": {
+  "anzahl": 1,
+  "erst": "2026-12-02T05:36:25.410986+00:00",
+  "letzt": "2026-12-02T05:36:25.410986+00:00",
+  "meldung": "Bestandseinbruch: 24 statt 1881 Produkte (1. Gesamt-Run in Folge), Abruffehler?",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Those Days"
+ },
+ "Those Days|Bestandseinbruch: 24 statt 2006 Produkte (1. Gesamt-Run in Folge), Abruffehler?": {
+  "anzahl": 1,
+  "erst": "2026-12-26T05:55:27.062137+00:00",
+  "letzt": "2026-12-26T05:55:27.062137+00:00",
+  "meldung": "Bestandseinbruch: 24 statt 2006 Produkte (1. Gesamt-Run in Folge), Abruffehler?",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Those Days"
+ },
+ "Those Days|Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-he": {
+  "anzahl": 1,
+  "erst": "2026-12-17T14:48:59.324879+00:00",
+  "letzt": "2026-12-17T14:48:59.324879+00:00",
+  "meldung": "Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1248/chrome-he",
+  "modi": [
+   "priority"
+  ],
+  "quelle": "Those Days"
+ },
+ "Trikot Store|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 2,
+  "erst": "2026-11-13T19:08:27.855419+00:00",
+  "letzt": "2026-12-06T08:09:27.204898+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Trikot Store"
+ },
+ "Trikotcult|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 1,
+  "erst": "2026-12-23T09:38:37.104577+00:00",
+  "letzt": "2026-12-23T09:38:37.104577+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Trikotcult"
+ },
+ "Trikotstoff|geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop": {
+  "anzahl": 2,
+  "erst": "2026-11-06T11:08:16.746427+00:00",
+  "letzt": "2026-12-04T12:09:25.914828+00:00",
+  "meldung": "geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Trikotstoff"
+ },
+ "Vintage Kit Co|SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by": {
+  "anzahl": 22,
+  "erst": "2026-11-27T10:01:58.115694+00:00",
+  "letzt": "2026-12-18T05:32:44.509803+00:00",
+  "meldung": "SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=1 (Caused by",
+  "modi": [
+   "full"
+  ],
+  "quelle": "Vintage Kit Co"
+ },
+ "Vintage Kit Co|SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C": {
+  "anzahl": 314,
+  "erst": "2026-11-27T08:39:32.970418+00:00",
+  "letzt": "2026-12-18T08:39:30.875182+00:00",
+  "meldung": "SSLError: HTTPSConnectionPool(host='vintagekitco.com', port=443): Max retries exceeded with url: /products.json?limit=40&page=1 (C",
+  "modi": [
+   "drop"
+  ],
+  "quelle": "Vintage Kit Co"
+ }
+}
