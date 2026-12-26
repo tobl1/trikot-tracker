@@ -1,6 +1,6 @@
 # Trikot-Tracker
 
-Stand: 26.12.2026 18:50 Uhr (drop), 362 aktuelle Treffer in XL/XXL
+Stand: 26.12.2026 19:09 Uhr (drop), 351 aktuelle Treffer in XL/XXL
 
 ## Thiago (5)
 
@@ -12,20 +12,15 @@ Stand: 26.12.2026 18:50 Uhr (drop), 362 aktuelle Treffer in XL/XXL
 | [2013-14 BAYERN MUNCHEN *THIAGO* SHIRT XL](https://classic-shirts.com/product-eng-321702-2013-14-BAYERN-MUNCHEN-THIAGO-SHIRT-XL.html) | XL | 8/10 | £54.99 | Classic-Shirts | 01.10. |
 | [2019/20 - Bayern Munich - Thiago #6 (2XL)](https://www.vintagefootballarea.com/products/2019-20-bayern-munich-thiago-6-2xl-1) | XXL | Very Good | 79.99 EUR | Vintage Football Area | 01.10. |
 
-## Barça 2008-2013 (34)
+## Barça 2008-2013 (29)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
 | [2010-11 Barcelona Nike Away Shirt XXL](https://casualfootballshirts.co.uk/products/2010-11-barcelona-nike-away-shirt-xxl) | XXL |  | 125.00 GBP | Casual Football Shirts | 20.12. |
 | [2009-11 Barcelona Nike Away Shirt *Mint*](https://casualfootballshirts.co.uk/products/2009-11-barcelona-nike-away-shirt-mint) | XL |  | 125.00 GBP | Casual Football Shirts | 19.12. |
 | [2009-11 Barcelona Nike Away Shirt *Mint* XL](https://classicfootballkit.co.uk/products/2009-11-barcelona-nike-away-shirt-mint-49334786687323) | XL |  | 125.00 GBP | Classic Football Kit | 30.11. |
-| [FC Barcelona 08/09 Away](https://thosedays.com/listing/fc-barcelona-08-09-away-td-3534) | XXL | Very Good | 134.95 EUR | Those Days | 25.11. |
-| [FC Barcelona 11/12 Home](https://thosedays.com/listing/fc-barcelona-11-12-home-td-3360) | XL | Mint | 149.95 EUR | Those Days | 25.11. |
-| [FC Barcelona 12/13 Away](https://thosedays.com/listing/fc-barcelona-12-13-away-td-11018) | XL | Mint | 114.95 EUR | Those Days | 25.11. |
-| [FC Barcelona 12/13 Away](https://thosedays.com/listing/fc-barcelona-12-13-away-td-2243) | XL | Mint | 85.00 EUR | Those Days | 25.11. |
 | [2012/13 - Barcelone (XL)](https://www.vintagefootballarea.com/products/2012-13-barcelone-xl-61) | XL |  | 69.99 EUR | Vintage Football Area | 23.11. |
 | [Barcelona 2011/2012 Local (XXL)](https://futmaniacos.com/products/barcelona-2011-2012-local-xxl) | XXL |  | 79.95 EUR | Futmaniacos | 12.11. |
-| [FC Barcelona uitshirt 2008-2010 maat XL](https://kickandrushshop.nl/fc-barcelona-uitshirt-2008-2010-maat-xl/) | XL | Very Good | 104.90 EUR | Kick and Rush | 10.11. |
 | [2008-10 FC BARCELONA SHIRT XXL](https://classic-shirts.com/product-eng-212880-2008-10-FC-BARCELONA-SHIRT-XXL.html) | XXL | 8/10 | £69.99 | Classic-Shirts | 10.11. |
 | [2008-10 FC BARCELONA BASIC SHIRT XL](https://classic-shirts.com/product-eng-251857-2008-10-FC-BARCELONA-BASIC-SHIRT-XL.html) | XL | 8/10 | £49.99 | Classic-Shirts | 10.11. |
 | [2008-10 FC BARCELONA BASIC SHIRT XL](https://classic-shirts.com/product-eng-308900-2008-10-FC-BARCELONA-BASIC-SHIRT-XL.html) | XL | 8/10 | £79.99 | Classic-Shirts | 10.11. |
@@ -74,14 +69,13 @@ Stand: 26.12.2026 18:50 Uhr (drop), 362 aktuelle Treffer in XL/XXL
 | [Trikot - Spanien - 2010/2011 - XL - Heim](https://trikotparadies.shop/products/trikot-spanien-2010-2011-xl-heim-10034) | XL | 10/10 | 49.00 EUR | Trikotparadies | 06.11. |
 | [2011-12 SPAIN SHIRT XL](https://classic-shirts.com/product-eng-272774-2011-12-SPAIN-SHIRT-XL.html) | XL | 9/10 | £59.99 | Classic-Shirts | 01.10. |
 
-## Alonso (Xabi) (11)
+## Alonso (Xabi) (10)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
 | [LIVERPOOL 2003/04 ALONSO AWAY SHIRT (XL) REEBOK](https://kickoffvintage.com/products/liverpool-2003-04-alonso-away-shirt-xl-reebok-liv-00262) | XL | Excellent | 149.99 EUR | Kickoff Vintage | 10.12. |
 | [2006/07 Liverpool Third Football Shirt (XL) Adidas #14 Alonso](https://casualfootballshirts.co.uk/products/2006-07-liverpool-third-football-shirt-xl-adidas-14-alonso) | XL | Excellent | 90.00 GBP | Casual Football Shirts | 27.11. |
 | [2006/07 Liverpool Third Football Shirt (XL) Adidas #14 Alonso](https://footballfinery.co.uk/products/2006-07-liverpool-third-football-shirt-xl-adidas-14-alonso-ff308026) | XL | Excellent | 109.95 EUR | Football Finery | 27.11. |
-| [Real Madrid 10/11 Home ALONSO #14](https://thosedays.com/listing/real-madrid-10-11-home-14-alonso-td-8417) | XL | Excellent | 90.00 EUR | Those Days | 25.11. |
 | [2012/14 Spain Alonso #14 Away Shirt (XL) Adidas](https://classicfootballkit.co.uk/products/2012-14-spain-alonso-14-away-shirt-xl-adidas-xl-ydbtt3oo-21-ck) | XL |  | 99.99 GBP | Classic Football Kit | 03.11. |
 | [2014/15 Bayern Munich Home Football Shirt (2XL) Adidas #3 Alonso](https://casualfootballshirts.co.uk/products/2014-15-bayern-munich-home-football-shirt-2xl-adidas-3-alonso) | 2XL | Excellent | 80.00 GBP | Casual Football Shirts | 01.10. |
 | [2014/15 Bayern Munich Home Football Shirt (2XL) Adidas #3 Alonso](https://footballfinery.co.uk/products/2014-15-bayern-munich-home-football-shirt-2xl-adidas-3-alonso-ff302752) | 2XL | Excellent | 97.95 EUR | Football Finery | 01.10. |
@@ -101,12 +95,11 @@ Stand: 26.12.2026 18:50 Uhr (drop), 362 aktuelle Treffer in XL/XXL
 | [2023 - Italie - Barella #18 (XL)](https://www.vintagefootballarea.com/products/2023-italie-barella-18-xl-2) | XL | Very Good | 74.99 EUR | Vintage Football Area | 01.10. |
 | [2024/25 - Inter Milan - Barella #23 (XL)](https://www.vintagefootballarea.com/products/2024-25-inter-milan-barella-23-xl-1) | XL | Very Good | 89.99 EUR | Vintage Football Area | 01.10. |
 
-## Benzema (23)
+## Benzema (22)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
 | [FRANCE 2012 AWAY SHIRT - BENZEMA 10 - XL](https://thesoccerarchive.com/products/france-2012-away-shirt-benzema-10-xl) | XL |  | 135.00 EUR | The Soccer Archive | 23.12. |
-| [Olympique Lyonnais 07/08 Third BENZEMA #10](https://thosedays.com/listing/olympique-lyonnais-07-08-third-10-benzema-td-12999) | XL | Excellent | 121.00 EUR | Those Days | 18.12. |
 | [Real Madrid 2022-23 Adidas hazai UCL Karim Benzema foci mez XXL](https://mezek.hu/products/real-madrid-2022-23-adidas-home-ucl-karim-benzema-football-shirt-size-xxl) | XXL |  | 29990.00 HUF | Mezek | 16.12. |
 | [2019/20 Real Madrid Home Football Shirt (2XL) Adidas #9 Benzema](https://casualfootballshirts.co.uk/products/2019-20-real-madrid-home-football-shirt-2xl-adidas-9-benzema) | XXL | Excellent | 100.00 GBP | Casual Football Shirts | 15.12. |
 | [2019/20 Real Madrid Home Football Shirt (2XL) Adidas #9 Benzema](https://footballfinery.co.uk/products/2019-20-real-madrid-home-football-shirt-2xl-adidas-9-benzema-ff307266) | XXL | Excellent | 122.95 EUR | Football Finery | 08.12. |
@@ -163,37 +156,34 @@ Stand: 26.12.2026 18:50 Uhr (drop), 362 aktuelle Treffer in XL/XXL
 | [Nederland 2026 Thuis Shirt Frenkie De Jong #21 (XL)](https://thefootballtemple.com/products/nederland-2026-thuis-shirt-de-jong-21-xl-7439) | XL | 9/10 | 124.95 EUR | The Football Temple | 21.11. |
 | [Netherlands World Cup 2026 Home Shirt - F. De Jong #21 (XL)](https://secondhalfstore.com/products/netherlands-world-cup-2026-home-shirt-f-de-jong-21-xl) | XL |  | 94.95 EUR | Secondhalf | 08.10. |
 
-## Henry (6)
+## Henry (5)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
 | [2006/07 Arsenal Henry #14 Away Shirt (XL) Nike](https://first11shirts.com/products/2006-07-arsenal-henry-14-away-shirt-xl-nike) | XL |  | 149.99 EUR | First 11 Shirts | 23.12. |
 | [Arsenal FC 2002/2003 Trikot XL Auswärts Nike #14 Henry](https://trikotstoremsz.de/products/arsenal-fc-2002-2003-trikot-xl-auswarts-nike) | XL |  | 149.00 EUR | Trikot Store | 16.12. |
 | [Arsenal FC 1999–2001 Auswärtstrikot – Thierry Henry #14 (XL)](https://jersely.com/products/arsenal-fc-1999-2001-auswartstrikot-thierry-henry-14-xl) | XL |  | 149.99 EUR | Jersely | 13.12. |
-| [Arsenal 02/03 Home HENRY #14](https://thosedays.com/listing/arsenal-02-03-home-14-henry-td-11776) | XL | Excellent | 140.00 EUR | Those Days | 25.11. |
 | [Maglia calcio vintage Arsenal Henry Nike Fly Emirates *NEW* XXL Premier League](https://greensportvintage.com/products/maglia-calcio-vintage-arsenal-henry-nike-fly-emirates-new-xxl-premier-league) | XXL |  | 149.90 EUR | Green Sport Vintage | 01.10. |
 | [maglia henry Arsenal vintage Nike 2002 2003 Invicibles O2 XL Highbury Premier](https://greensportvintage.com/products/maglia-henry-arsenal-vintage-nike-2002-2003-invicibles-o2-xl-highbury-premier) | XL |  | 119.90 EUR | Green Sport Vintage | 01.10. |
 
-## Holland Heim 2010/11 (9)
+## Holland Heim 2010/11 (8)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
 | [2010/12 - Pays-Bas (XL)](https://www.vintagefootballarea.com/products/2010-12-pays-bas-xl-6) | XL |  | 29.99 EUR | Vintage Football Area | 16.12. |
 | [2010-2011 Holland home shirt - XLarge](https://www.classicfootballcollectibles.com/international-teams/europe/2010-2011-holland-home-shirt-xlarge) | XL | Used | 61.38 EUR | classicfootballcollectibles.com | 10.11. |
 | [Nederland 2010 Thuis Shirt (XXL)](https://www.devoetbaltempel.nl/en/products/5179) | XXL | 7/10 | 88.00 EUR | Devoetbaltempel | 10.11. |
-| [Nederland thuisshirt 2010-2012 Maat – XL](https://kickandrushshop.nl/nederland-thuisshirt-2010-2012-maat-xl/) | XL | Very Good | 84.90 EUR | Kick and Rush | 10.11. |
 | [Nederland 2010 Thuis Shirt (XXL)](https://thefootballtemple.com/products/5179) | XXL | 7/10 | 79.95 EUR | The Football Temple | 10.11. |
 | [Trikot - Niederlande - 2010 - XL - Heim](https://trikotparadies.shop/products/trikot-niederlande-2010-xl-heim) | XL | 9.5/10 | 49.00 EUR | Trikotparadies | 10.11. |
 | [2010/12 - Pays-Bas (2XL)](https://www.vintagefootballarea.com/products/2010-12-pays-bas-2xl-4) | XXL |  | 44.99 EUR | Vintage Football Area | 10.11. |
 | [2010/12 - Pays-Bas (XL)](https://www.vintagefootballarea.com/products/2010-12-pays-bas-xl-4) | XL |  | 54.99 EUR | Vintage Football Area | 10.11. |
 | [Niederlande Nationalmannschaft – FIFA Weltmeisterschaft 2010 – Player Version – Gr. XXL](https://www.mrskully.de/product/24416853/niederlande-nationalmannschaft-fifa-weltmeisterschaft-2010-player-version-gr-xxl) | XXL |  | 49,95 € | Mr.Skully | 09.11. |
 
-## HSV 1990-2016 (3)
+## HSV 1990-2016 (2)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
 | [Trikot - Hamburger SV - Bernardo Romeo - 2002/2003 - XL - Auswärts](https://trikotparadies.shop/products/trikot-hamburger-sv-bernardo-romeo-2002-2003-xl-auswaerts-12527) | XL | 8/10 | 149.00 EUR | Trikotparadies | 25.12. |
-| [Hamburger SV thuisshirt 2009-2010 Ruud van Nistelrooy Maat – XXL](https://kickandrushshop.nl/hamburger-sv-thuisshirt-2009-2010-ruud-van-nistelrooy-maat-xxl/) | XXL | Very Good | 129.90 EUR | Kick and Rush | 21.11. |
 | [Trikot - Hamburger SV - Müller - 2016/2017 - XL - Auswärts](https://trikotparadies.shop/products/trikot-hamburger-sv-2016-2017-xl-auswarts) | XL |  | 69.00 EUR | Trikotparadies | 05.10. |
 
 ## Inter 2004-06 (1)
@@ -263,7 +253,7 @@ Stand: 26.12.2026 18:50 Uhr (drop), 362 aktuelle Treffer in XL/XXL
 | [Trikot - Real Madrid - Toni Kroos - 2018/2019 - XL - Drittes](https://trikotparadies.shop/products/trikot-real-madrid-toni-kroos-2018-2019-xl-drittes) | XL |  | 79.00 EUR | Trikotparadies | 01.10. |
 | [2022-23 Real Madrid adidas Third Shirt Kroos #8 *w/tags* XL](https://www.vintagefootballshirts.com/products/2022-23-real-madrid-adidas-third-shirt-kroos-8-w-tags-xl) | XL |  | 119.95 EUR | Vintage Football Shirts | 01.10. |
 
-## Nike Total 90 (2004-06) (19)
+## Nike Total 90 (2004-06) (18)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
@@ -277,7 +267,6 @@ Stand: 26.12.2026 18:50 Uhr (drop), 362 aktuelle Treffer in XL/XXL
 | [2004/06 Holland Home Football Shirt (XL) Nike #10 V. Nistelrooy](https://casualfootballshirts.co.uk/products/2004-06-holland-home-football-shirt-xl-nike-10-v-nistelrooy) | XL | Excellent | 100.00 GBP | Casual Football Shirts | 04.12. |
 | [2004/06 Holland Home Football Shirt (XL) Nike #10 V. Nistelrooy](https://footballfinery.co.uk/products/2004-06-holland-home-football-shirt-xl-nike-10-v-nistelrooy-ff308396) | XL | Excellent | 122.95 EUR | Football Finery | 04.12. |
 | [2004/06 - Pays-Bas - Van Nistelrooy #10 (2XL)](https://www.vintagefootballarea.com/products/2004-06-pays-bas-van-nistelrooy-10-2xl-1) | XXL |  | 149.99 EUR | Vintage Football Area | 26.11. |
-| [Juventus 04/05 Home IBRAHIMOVIC #9](https://thosedays.com/listing/juventus-04-05-home-9-ibrahimovic-td-3703) | XL | Excellent | 150.00 EUR | Those Days | 25.11. |
 | [Mexico Away Shirt 2004/06 (XL) R.Marquez 4](https://casualfootballshirts.co.uk/products/mexico-away-shirt-2004-06-xl-r-marquez-4) | XL | Good | 99.99 GBP | Casual Football Shirts | 23.11. |
 | [Mexico Away Shirt 2004/06 (XL) R.Marquez 4](https://infinityfootballshirts.com/products/mexico-away-shirt-2004-06-xl-r-marquez-4) | XL | Good | 122.95 EUR | Infinity Football Shirts | 15.11. |
 | [maglia calcio vintage Juventus Del Piero Nike shirt 2004 2005 jersey TAMOIL XL](https://greensportvintage.com/products/maglia-calcio-vintage-juventus-del-piero-nike-shirt-2004-2005-jersey-tamoil-xl) | XL |  | 149.90 EUR | Green Sport Vintage | 09.11. |
@@ -391,7 +380,7 @@ Stand: 26.12.2026 18:50 Uhr (drop), 362 aktuelle Treffer in XL/XXL
 | [2006/08 Holland Away Football Shirt (XL) Nike #11 Van Der Vaart](https://footballfinery.co.uk/products/2006-08-holland-away-football-shirt-xl-nike-11-van-der-vaart-ff307463) | XL | Excellent | 122.95 EUR | Football Finery | 20.11. |
 | [2000/01 Ajax Van der Vaart #23 Home Shirt (XL) Adidas](https://first11shirts.com/products/2000-01-ajax-van-der-vaart-23-home-shirt-xl-adidas) | XL |  | 149.99 EUR | First 11 Shirts | 19.11. |
 
-## Van Nistelrooy (20)
+## Van Nistelrooy (19)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
@@ -402,7 +391,6 @@ Stand: 26.12.2026 18:50 Uhr (drop), 362 aktuelle Treffer in XL/XXL
 | [2004/06 Holland Home Football Shirt (XL) Nike #10 V. Nistelrooy](https://casualfootballshirts.co.uk/products/2004-06-holland-home-football-shirt-xl-nike-10-v-nistelrooy) | XL | Excellent | 100.00 GBP | Casual Football Shirts | 04.12. |
 | [2004/06 Holland Home Football Shirt (XL) Nike #10 V. Nistelrooy](https://footballfinery.co.uk/products/2004-06-holland-home-football-shirt-xl-nike-10-v-nistelrooy-ff308396) | XL | Excellent | 122.95 EUR | Football Finery | 04.12. |
 | [2004/06 - Pays-Bas - Van Nistelrooy #10 (2XL)](https://www.vintagefootballarea.com/products/2004-06-pays-bas-van-nistelrooy-10-2xl-1) | XXL |  | 149.99 EUR | Vintage Football Area | 26.11. |
-| [Hamburger SV thuisshirt 2009-2010 Ruud van Nistelrooy Maat – XXL](https://kickandrushshop.nl/hamburger-sv-thuisshirt-2009-2010-ruud-van-nistelrooy-maat-xxl/) | XXL | Very Good | 129.90 EUR | Kick and Rush | 21.11. |
 | [2008-10 NETHERLANDS *V. NISTELROOY* SHIRT XL](https://classic-shirts.com/product-eng-387089-2008-10-NETHERLANDS-V-NISTELROOY-SHIRT-XL.html) | XL | 9/10 | £79.99 | Classic-Shirts | 18.11. |
 | [NETHERLANDS 2006 VAN NISTELROOY AWAY BNWT SHIRT (XXL) NIKE](https://kickoffvintage.com/products/netherlands-2006-van-nistelrooy-away-bnwt-shirt-xxl-nike-cft90-0253) | XXL | BNWT | 149.99 EUR | Kickoff Vintage | 12.11. |
 | [2008-10 NETHERLANDS *V. NISTELROOY* SHIRT XXL](https://classic-shirts.com/product-eng-386206-2008-10-NETHERLANDS-V-NISTELROOY-SHIRT-XXL.html) | XXL | 8/10 | £69.99 | Classic-Shirts | 11.11. |
