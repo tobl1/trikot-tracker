@@ -17,6 +17,13 @@ LISTE = "/browse?size=XL,XXL&sort=newest"
 MAX_FULL = 120        # Nachladungen im Gesamt-Run (je 24 Karten), Sicherung gegen Endlosschleifen
 MAX_FAST = 4          # Schnell-Run: ca. 100 neueste
 PAUSE_MS = 1500       # zwischen zwei Nachladungen
+GEDULD = 10           # so oft darf nichts nachkommen, bevor Schluss ist (26.12.2026: nach 3 Versuchen mit 24 von 2.006 Schluss)
+MIN_ANTEIL = 0.8      # Gesamt-Run: weniger als dieser Anteil geladen = Fehler, damit nichts fälschlich als "weg" gilt
+
+
+def incomplete(n, total, mode):
+    """Gesamt-Run hat deutlich weniger Karten geladen, als die Seite selbst nennt"""
+    return mode == "full" and bool(total) and n < min(total, MAX_FULL * 24) * MIN_ANTEIL
 
 # Karte: <a href="/listing/…"> mit Bild-Block und Text-Block: <p>Titel</p> <div><span>Größe</span><span>Zustand</span></div>
 # <p><span>€159</span><span>.99</span></p>, reduziert <div><p><span>€75</span><span>.96</span></p><span>€94.95</span><span>-20%</span></div>
@@ -80,7 +87,7 @@ def thosedays_run(shop, base, mode):
                 if total and n_now >= total:
                     break
                 still = still + 1 if n_now == n else 0
-                if still >= 3:          # dreimal nichts nachgekommen: Ende
+                if still >= (GEDULD if total else 3):   # nichts mehr nachgekommen: Ende
                     break
                 n = n_now
                 page.mouse.wheel(0, 20000)
@@ -89,6 +96,8 @@ def thosedays_run(shop, base, mode):
             cards = page.evaluate(CARDS_JS)
         finally:
             browser.close()
+    if incomplete(len(cards), total, mode):
+        raise RuntimeError(f"unvollständig, nur {len(cards)} von {total} Trikots geladen")
     seen, items = set(), []
     for c in cards:
         it = card_item(shop, c)

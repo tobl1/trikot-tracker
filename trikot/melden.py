@@ -104,6 +104,8 @@ def send_outbox(status_store=None, key=None):
                 problems.append(("App-Push", f"Push nicht angenommen (HTTP {code or 'Verbindung'})"))
         if ok or (e.get("nur_abo") and e["nur_abo"] not in abos):
             sent += ok
+            if ok and not e.get("nur_abo") and status_store is not None:
+                status_store["push_zuletzt"] = now().isoformat()
         else:
             keep.append(e)
     speicher.save_json(speicher.OUTBOX_FILE, keep)

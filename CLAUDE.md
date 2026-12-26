@@ -847,3 +847,28 @@ sperren alle Bots mit `Disallow: /`, keine offene Such-Schnittstelle, also weite
   Those Days "Fan Shirt" (Barça 09/10) als unpassend gemeldet, Einzelfall. Push-Abo am 14.12. erloschen, Nutzer hat neu
   aktiviert (#154). 44Trikots über die Fundgrube aufgenommen (#158), läuft mit 740 Artikeln
 
+
+## Prüfung 27.12.2026 (CFS, Drops, Push, Laufzeit)
+
+- **CFS endgültig aus** (`plattform: aus`, `nur_link: ja` = bleibt mit Link in "Alle Shops"): 403 auch lokal, auf der Startseite und
+  auf der in robots.txt genannten Produkt-Sitemap; robots.txt verbietet zudem `/catalogsearch/`, also genau unsere Suche. Nicht
+  umgehen. Saubere Wege: Partnerprogramm (Awin, Produktliste) oder CFS um Zugang bitten, beides muss der Nutzer anstoßen.
+  Aktion 20 % laut Nutzer, Ende unbekannt, geschätzt bis 03.01.2027
+- **Push:** "Erneut aktivieren" schickte immer das alte Abo noch einmal (`getSubscription`), ein totes blieb also tot. Jetzt erst
+  `unsubscribe`, dann neu. App prüft beim Öffnen selbst (`checkPush`): Mitteilungen aus, Abo weg, oder letzter Versand
+  (`push_zuletzt` in status.json/treffer.json) nach dem letzten Empfang (`sw.js` → Cache `ttt-push` → `empfangen`), dann Hinweis
+  mit Knopf. Echtes iPhone nicht getestet
+- **Radar bei großen Schüben:** nur die ersten 120 neuen Artikel, Casual Football Shirts stellt oft Hunderte auf einmal ein
+  (19.12.: 13 Treffer erst 12 Std. später im Gesamt-Run). Jetzt große Seiten bis zur letzten Prüfung (`RADAR_BULK_PAGES`)
+- **Gesamt-Run 66 → 97 Min.:** jeder Shop hinter der Passwortseite wurde trotzdem mit allen Suchbegriffen abgefragt (90 Abrufe,
+  ca. 20 Min. hinter der Shopify-Bremse, zuletzt vier Shops). Bei 401 ist jetzt sofort Schluss
+- **Drop-Kalender:** `published_at` ist das Einstellen, nicht die Öffnung. First 11 und Kickoff öffnen Do 20 Uhr, Nostalgic Sa
+  16 Uhr (aus den Fundzeiten), feste Angaben eingetragen (First 11 Fr 19 Uhr war falsch). Bei fester Angabe am selben Tag und bei
+  Streuung über 2 Std. zeigt der Kalender die Messung nicht mehr
+- Tempo gemessen (94 Shopify-Treffer seit 08.12.): meist 3 bis 30 Min. nach dem Einstellen gefunden
+- Those Days: am 26.12. nach 24 von 2.006 Schluss (3 leere Versuche). Mehr Geduld (`GEDULD`), unter 80 % = Fehler
+- Kick and Rush, 3kots: liefern lokal alles, an GitHub 200 ohne JSON (vermutlich Prüfseite). Steht jetzt so im Fehler-Log, FYJ
+  springt ein. Beobachten
+- Devoetbaltempel ist seit der Fundgrube (#139) eigener Shop, die 10 % Newsletter des Nutzers vom 27.11. jetzt eingetragen
+- Ribéry ohne Galatasaray (#163). #161 (VFA Kindergröße) und #162 (Zustand) nicht per Text lösbar
+- App lokal im echten Safari-Unterbau testen: Playwright `webkit` mit Gerät "iPhone 13", Kopie von docs/ plus treffer.json

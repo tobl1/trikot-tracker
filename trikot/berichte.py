@@ -89,9 +89,10 @@ def write_dashboard(seen, status_store, mode, ts, watch_cfg, shops):
             # alle Shops mit Link (App: Bereich "Alle Shops", Nutzer 26.11.2026: Rabatte selbst schnell prüfen)
             "shops": [{"name": s["name"], "url": s["url"]} for s in shops
                       if str(s.get("sperren", "")).lower() not in ("ja", "true", "yes")
-                      and (s.get("plattform") or "auto").lower() != "aus"],
+                      and ((s.get("plattform") or "auto").lower() != "aus" or s.get("nur_link"))],
             "preisgrenze": (watch_cfg.get("preisgrenze") or {}),
             "kurse_datum": kurse.get("datum", ""), "treffer": items,
+            "push_zuletzt": status_store.get("push_zuletzt", ""),   # App prüft damit, ob Pushes auf dem Gerät ankommen
             "push_abos": len(status_store.get("push_abos") or {}),   # 0: Dashboard warnt (keine Pushes)
             "quellen": quellen.get("liste", []), "quellen_stand": quellen.get("zeit", "")}
     speicher.DASHBOARD_FILE.parent.mkdir(exist_ok=True)

@@ -26,7 +26,9 @@
 fyj: an
 
 shops:
-  - {name: Classic Football Shirts, aktion: {text: "Black Friday: 20 % auf alles (laut Nutzer)", prozent: 20, bis: "2026-12-01"}, url: "https://www.classicfootballshirts.co.uk", plattform: cfs, min_zustand: 7}
+  # CFS seit 27.12.2026 aus: sperrt seit 15.11. jeden automatischen Abruf (403, auch lokal und die Sitemap), robots.txt verbietet
+  # die Suche (/catalogsearch/). Wird nicht umgangen. Bleibt mit Link in "Alle Shops" (nur_link). Aktionsende unbekannt, geschätzt
+  - {name: Classic Football Shirts, aktion: {text: "20 % auf alles (laut Nutzer, Ende unbekannt)", prozent: 20, ab: "2026-12-27", bis: "2027-01-03"}, url: "https://www.classicfootballshirts.co.uk", plattform: aus, nur_link: ja, hinweis: "Shop sperrt automatische Abrufe, bitte selbst reinschauen", min_zustand: 7}
   - {name: Cult Kits, aktion: {text: "Black Friday: 20 % (laut Nutzer)", prozent: 20, bis: "2026-12-01"}, rabatt: "10 % auf die erste Bestellung (Newsletter)", versand: "ab £14.95 (DHL Economy Europe)", url: "https://www.cultkits.com", drop: ["täglich 18:00 Europe/London"]}   # "Daily Drop" laut Shop
   - {name: Classic11, aktion: {text: "Black Friday: 20 % (laut Nutzer)", prozent: 20, bis: "2026-12-01"}, url: "https://classic11.com"}
   - {name: RB-Jerseys, url: "https://www.rb-jerseys.com"}
@@ -50,7 +52,7 @@ shops:
   - {name: House of Football Shirts, url: "https://houseoffootballshirts.com", plattform: aus, hinweis: "nur noch Laden in Den Haag, kein Online-Sortiment (01.10.2026)"}
   - {name: ClassicShirts-FC, url: "https://classicshirts-fc.com", plattform: fyj}
   # Drop-Termine laut Mail an den Nutzer (15.10.2026): 17.10. 6 Uhr, 31.10. 16 Uhr (deutsche Zeit)
-  - {name: Nostalgic Football Shirts, url: "https://nostalgicfootballshirts.com", drop: ["2026-10-17 06:00", "2026-10-31 16:00"]}
+  - {name: Nostalgic Football Shirts, url: "https://nostalgicfootballshirts.com", drop: ["Sa 16:00"]}
   - {name: Back to the Football, url: "https://backtothefootball.com"}
   - {name: Vintage Football Area, aktion: {text: "Black Friday: 20 % (laut Nutzer)", prozent: 20, bis: "2026-12-01"}, rabatt: "10 % auf die erste Bestellung (Newsletter)", url: "https://www.vintagefootballarea.com"}
   - {name: 3kots, url: "https://3kots.com"}
@@ -63,13 +65,14 @@ shops:
   - {name: Classic-Shirts, url: "https://classic-shirts.com", plattform: idosell}
   - {name: FootballShirts.com, url: "https://footballshirts.com"}
   - {name: Sense of Goal, url: "https://www.senseofgoal.com"}
-  - {name: Kickoff Vintage, url: "https://kickoffvintage.com"}
+  - {name: Kickoff Vintage, url: "https://kickoffvintage.com", drop: ["Do 20:00"]}   # Öffnung gemessen (6x Do 20:08 gefunden)
   - {name: Jerseys Hermanos, url: "https://jerseyshermanos.com"}
   - {name: Nanos Football Jerseys, aktion: {text: "Black Week: 20 % auf alles, 23. bis 30.11.", prozent: 20, bis: "2026-11-30"}, url: "https://nanosfootballjerseys.com"}
   - {name: 1Klopp Shop, rabatt: "10 % auf die erste Bestellung", url: "https://1kloppshop.com", plattform: fyj}   # TLS-Fehler des Shops seit 09.11.2026 (auch lokal), über FYJ
   - {name: Kick It Vintage, url: "https://kickitvintage.de"}
   - {name: The Hoff Classics, url: "https://www.thehoffclassics.com", plattform: fyj}
   - {name: Trikotparadies, url: "https://trikotparadies.shop", drop: ["Fr 19:00"]}
+  - {name: Devoetbaltempel, rabatt: "10 % Newsletter (laut Nutzer)", url: "https://devoetbaltempel.nl", schnellcheck: nein}   # aus der Fundgrube (#139), hier wegen Rabatt
   - {name: The Football Temple, url: "https://thefootballtemple.com"}   # NL, Titel auf Niederländisch
 
 # ---------------------------------------------------------------------
@@ -100,7 +103,7 @@ shops:
   - {name: Vice Football Store, aktion: {text: "Black Friday: 25 % auf alles", prozent: 25, bis: "2026-12-01"}, rabatt: "20 % auf die erste Bestellung", url: "https://vicefootballstore.com", schnellcheck: nein}
   - {name: Vintage Football Jerseys, url: "https://vintage-football-jerseys.co.uk", schnellcheck: nein}
 
-  - {name: First 11 Shirts, aktion: {text: "Black Friday: bis zu 75 % auf ausgewählte Trikots", bis: "2026-12-01"}, rabatt: "11 % Gutschein (Newsletter)", url: "https://first11shirts.com", drop: ["Fr 19:00"]}
+  - {name: First 11 Shirts, aktion: {text: "Black Friday: bis zu 75 % auf ausgewählte Trikots", bis: "2026-12-01"}, rabatt: "11 % Gutschein (Newsletter)", url: "https://first11shirts.com", drop: ["Do 20:00"]}   # Öffnung gemessen (6x Do 20:08), nicht Fr 19 Uhr
   - {name: Football Cat, url: "https://footballcat.eu", plattform: aus, hinweis: "Bot-Schutz (JS-Prüfung), wird bewusst nicht umgangen; Drop Sa 16 Uhr laut Nutzer; nicht bei FYJ"}   # Nachbauten per Titel ("Reissue", "Repro", "Score Draw") ausgeschlossen
 
 # Wix-Shops (seit 04.10.2026 direkt über die öffentliche Shop-Schnittstelle), große nur nachts

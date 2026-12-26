@@ -334,6 +334,7 @@ def test_postausgang(tmp_path, monkeypatch):
     monkeypatch.setattr(trikot.melden.webpush, "send", lambda s, msg, k: 201 if msg["title"].startswith("🔥") else 500)
     sent, left, dropped, problems = trikot.melden.send_outbox(st, key)
     assert (sent, left, dropped) == (1, 1, 0)                                    # einer klappt, einer bleibt
+    assert st["push_zuletzt"]                                                    # App prüft damit den Empfang
     left = json.loads((tmp_path / "postausgang.json").read_text(encoding="utf-8"))
     assert [e["title"] for e in left] == ["⚽ 2 neue Treffer"]
     left[0]["zeit"] = "2020-01-01T00:00:00+00:00"                               # zu alt: verwerfen
@@ -979,3 +980,54 @@ def test_shops_yaml_ohne_doppelte():
     for s in shops:   # Aktion mit Prozentwert: Zahl zwischen 0 und 100
         if isinstance(s.get("aktion"), dict) and "prozent" in s["aktion"]:
             assert 0 < float(s["aktion"]["prozent"]) < 100, s["name"]
+
+
+def test_radar_grosser_schwung_wird_ganz_geholt():
+    """19.12.2026: Casual stellte Hunderte Artikel auf einmal ein, das Radar sah nur die ersten 120"""
+    t = tracker.now()
+    prods = [shopify_prod(f"Shirt {i}", f"h{i}", [var("XL")], published=(t - _dt.timedelta(minutes=5)).isoformat()) for i in range(600)]
+    prods += [shopify_prod(f"Alt {i}", f"a{i}", [var("XL")], published=(t - _dt.timedelta(days=3)).isoformat()) for i in range(600)]
+    http = FakeHttp([("/products.json", lambda p: {"products": prods[(p["page"] - 1) * p["limit"]:p["page"] * p["limit"]]})])
+    items, n = tracker.shopify_newest(http, "Shop", "https://s.com", "EUR", since=t - _dt.timedelta(minutes=30))
+    urls = [i["url"] for i in items]
+    assert len(urls) == len(set(urls)) and sum("/h" in u for u in urls) == 600
+    assert len(http.calls) == 6                                   # 3 kleine, 3 große, dann ist die letzte Prüfung erreicht
+
+
+def test_passwortseite_ohne_suche(monkeypatch):
+    """Geschlossener Shopify-Shop (401): nicht noch 90 Suchabrufe hinterher"""
+    import trikot.quellen as q
+    http = FakeHttp([])
+    http.codes[401] = 1
+    http.abgebrochen = None
+    monkeypatch.setattr(q, "Http", lambda *a, **k: http)
+    items, st = q.run_shop({"name": "Zu", "url": "https://zu.com"}, "full", M, {"https://zu.com": "shopify"}, {})
+    assert items == [] and st["fehler"].startswith("geschlossen (Passwortseite") and http.count <= 6
+
+
+def test_thosedays_unvollstaendig():
+    from trikot.quellen.thosedays import incomplete
+    assert incomplete(24, 2006, "full") and not incomplete(1990, 2006, "full")
+    assert not incomplete(100, 2006, "priority") and not incomplete(24, 0, "full")
+    assert not incomplete(2880, 9000, "full")                     # Sicherung MAX_FULL erreicht
+
+
+def test_drop_kalender_zeigt_oeffnung_statt_einstellen():
+    from trikot.rhythmus import drop_calendar
+    termin = lambda tag, h, streu: {"tag": tag, "uhrzeit": h, "minute": 24, "streuung_min": streu, "anzahl": 9}
+    st = {"quellen": {"liste": [{"name": "First", "rhythmus": {"typ": "drops", "anteil": 1.0, "abstand_tage": 7,
+          "termine": [termin("Do", 18, 15), termin("Mo", 12, 10), termin("Fr", 12, 621)]}}]}}
+    cal = drop_calendar([{"name": "First", "url": "https://f.com", "drop": ["Do 20:00"]}], st)
+    assert [(c["tag"], c["zeit"], c["quelle"]) for c in cal] == [("Mo", "12:24", "gemessen"), ("Do", "20:00", "fest")]
+
+
+def test_nur_link_shop_bleibt_in_der_liste(tmp_path, monkeypatch):
+    """CFS ist aus (sperrt automatische Abrufe), soll aber mit Link in "Alle Shops" stehen"""
+    import json
+    import trikot.berichte as b
+    import trikot.speicher as sp
+    monkeypatch.setattr(sp, "DASHBOARD_FILE", tmp_path / "treffer.json")
+    shops = [{"name": "CFS", "url": "https://cfs.uk", "plattform": "aus", "nur_link": True}, {"name": "Weg", "url": "https://w.de", "plattform": "aus"}]
+    b.write_dashboard({}, {"push_zuletzt": "2026-12-27T10:00:00+00:00"}, "drop", tracker.now().isoformat(), {}, shops)
+    d = json.loads((tmp_path / "treffer.json").read_text())
+    assert [s["name"] for s in d["shops"]] == ["CFS"] and d["push_zuletzt"].startswith("2026-12-27")

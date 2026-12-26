@@ -152,6 +152,7 @@ spieler:
 
   - name: Ribéry
     suche: ["ribery"]
+    ausschluss: ["galatasaray"]      # Meldung #163
 
   - name: Juninho (Pernambucano)
     suche: ["juninho"]

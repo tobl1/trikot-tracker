@@ -152,9 +152,14 @@ def drop_calendar(shops, status_store):
             if when and when > now() - dt.timedelta(minutes=DROP_WINDOW_MIN):   # vergangene Termine ausblenden
                 out.append({"shop": shop["name"], "tag": f"{WEEKDAYS[when.weekday()]} {when:%d.%m.}",
                             "zeit": f"{when:%H:%M}", "quelle": "termin", "datum": when.isoformat()})
+        fest = {d["tag"] for d in out if d["shop"] == shop["name"] and d["quelle"] == "fest"}
         r = rhythms.get(shop["name"]) or {}
         if r.get("typ") == "drops" and r.get("anteil", 0) >= DROP_MIN_SHARE:
             for x in r.get("termine") or []:
+                # Gemessen wird das Einstellen der Artikel. Ist die Öffnung bekannt (feste Angabe am selben Tag), gilt nur
+                # die (First 11: eingestellt 18:24, offen 20 Uhr). Sehr große Streuung ist kein Termin (z. B. ±10 Std.)
+                if x["tag"] in fest or x.get("streuung_min", 0) > DROP_MAX_SPREAD_MIN:
+                    continue
                 out.append({"shop": shop["name"], "tag": x["tag"], "zeit": f"{x['uhrzeit']:02d}:{x['minute']:02d}",
                             "quelle": "gemessen", "streuung": x.get("streuung_min", 0), "anzahl": x.get("anzahl", 0),
                             "abstand": r.get("abstand_tage"), "verschoben": x.get("verschoben", False)})

@@ -6,6 +6,8 @@ self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
 self.addEventListener("push", e => {
   let d = {};
   try { d = e.data ? e.data.json() : {}; } catch (err) { d = {title: "TTT", body: e.data ? e.data.text() : ""}; }
+  // Zeitpunkt merken: die App vergleicht ihn mit dem letzten Versand und merkt so, wenn Pushes hier nicht mehr ankommen
+  e.waitUntil(caches.open("ttt-push").then(c => c.put("empfangen", new Response(JSON.stringify({at: Date.now()})))).catch(() => {}));
   e.waitUntil(self.registration.showNotification(d.title || "TTT", {
     body: d.body || "",
     icon: "icon-192.png",

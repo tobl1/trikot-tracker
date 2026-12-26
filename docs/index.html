@@ -278,6 +278,7 @@ details[open] summary::after{content:"−"}
     <div class="upd" id="stand">lädt …</div>
   </header>
   <div class="warn" id="warn" hidden></div>
+  <div class="warn" id="pushlost" hidden><b id="pushlosttext"></b> Neue Treffer kommen hier gerade nicht als Push.<br><button class="addbtn big" id="pushfix">Push neu aktivieren</button></div>
   <nav class="tabs" id="tabs">
     <button data-view="all" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Alle</span></button>
     <button data-view="feed" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 16.5 5-5 4 4 8-8"/><path d="M15 7.5h5.5V13"/></svg><span>Neu pro Run</span></button>
@@ -623,20 +624,49 @@ const shortSize = g => /^(xxl|2xl|xx[- ]large)$/i.test(String(g).trim()) ? "XXL"
       : "Pushes kommen direkt von dieser App.";
     $("pushon").textContent = abo && perm === "granted" ? "Erneut aktivieren" : "Push in dieser App aktivieren";
   }
+  // Meldet sich das iPhone still ab (08.11., 14.12., 22.12.2026), nimmt Apple Pushes vermutlich weiter an, ohne sie zuzustellen. Deshalb
+  // prüft die App beim Öffnen selbst: Abo weg, oder wurde etwas verschickt, das hier nicht angekommen ist?
+  let pushLost = "";
+  async function checkPush(data){
+    pushLost = "";
+    const abo = store.get("pushabo");
+    if (!abo || !("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)) return;
+    if (Notification.permission !== "granted") { pushLost = "Mitteilungen sind auf diesem Gerät ausgeschaltet."; return; }
+    try {
+      const reg = await navigator.serviceWorker.getRegistration();
+      const sub = reg && await reg.pushManager.getSubscription();
+      if (!sub) { pushLost = "Das Push-Abo auf diesem Gerät ist erloschen."; return; }
+      let since = store.get("pushcheck");   // ab wann der Service Worker den Empfang mitschreibt
+      if (!since) { since = Date.now(); store.set("pushcheck", since); }
+      const r = await (await caches.open("ttt-push")).match("empfangen");
+      const got = r ? (await r.json()).at : 0;
+      const sent = data && data.push_zuletzt ? Date.parse(data.push_zuletzt) : 0;
+      if (sent > Math.max(got, since, Date.parse(abo.seit)) + 6e5 && Date.now() - sent > 9e5) pushLost = "Die letzte Push kam auf diesem Gerät nicht an.";
+    } catch (e) {}
+  }
+  async function showPushLost(data){
+    await checkPush(data);
+    $("pushlost").hidden = !pushLost;
+    $("pushlosttext").textContent = pushLost;
+  }
   async function enablePush(){
     try {
       if (!("serviceWorker" in navigator) || !("PushManager" in window)) return settingsState();
       if (await Notification.requestPermission() !== "granted") return settingsState();
       const reg = await navigator.serviceWorker.register("sw.js");
       await navigator.serviceWorker.ready;
-      let sub = await reg.pushManager.getSubscription();
-      if (!sub) sub = await reg.pushManager.subscribe({userVisibleOnly: true, applicationServerKey: unb64u(VAPID_PUBLIC)});
+      // Immer ein frisches Abo: "Erneut aktivieren" schickte bis 27.12.2026 das alte, tote Abo noch einmal
+      const old = await reg.pushManager.getSubscription();
+      if (old) await old.unsubscribe();
+      const sub = await reg.pushManager.subscribe({userVisibleOnly: true, applicationServerKey: unb64u(VAPID_PUBLIC)});
       const how = await createIssue("push", "Push für die App aktivieren", `abo: ${await sealAbo(sub.toJSON())}`);
       store.set("pushabo", {seit: new Date().toISOString()});
+      $("pushlost").hidden = true;
       settingsState();
       showToast(how === "direkt" ? "Push aktiviert, Bestätigung folgt" : "Auf der GitHub-Seite noch \"Submit\" tippen", 5000);
     } catch (e) {
       $("pushstate").textContent = "Aktivieren hat nicht geklappt: " + e.message;
+      showToast("Aktivieren hat nicht geklappt: " + e.message, 5000);
     }
   }
 
@@ -1077,7 +1107,8 @@ const shortSize = g => /^(xxl|2xl|xx[- ]large)$/i.test(String(g).trim()) ? "XXL"
       const [first, ...rest] = g;
       first.dupes = rest; rest.forEach(t => t.dupOf = first.id);
       const prices = g.map(t => t.eur).filter(v => v != null);
-      first.dupRange = prices.length ? `${eur(Math.min(...prices))} bis ${eur(Math.max(...prices))}` : "";
+      const lo = prices.length ? eur(Math.min(...prices)) : "", hi = prices.length ? eur(Math.max(...prices)) : "";
+      first.dupRange = lo === hi ? lo : `${lo} bis ${hi}`;
       first.dupShops = [...new Set(rest.map(t => t.shopName).filter(n => n !== first.shopName))];
     });
     $("stand").innerHTML = `<b>Stand ${esc(fmtDate(data.stand))}</b>${esc(MODE[data.modus] || data.modus || "")}`;
@@ -1188,6 +1219,7 @@ const shortSize = g => /^(xxl|2xl|xx[- ]large)$/i.test(String(g).trim()) ? "XXL"
   $("flagcancel").addEventListener("click", () => { $("flagsheet").hidden = true; });
   $("hidego").addEventListener("click", hideItem);
   $("pushon").addEventListener("click", enablePush);
+  $("pushfix").addEventListener("click", enablePush);
   $("toksave").addEventListener("click", async () => {
     const tok = $("tokinput").value.trim();
     if (!tok) return;
@@ -1292,7 +1324,7 @@ const shortSize = g => /^(xxl|2xl|xx[- ]large)$/i.test(String(g).trim()) ? "XXL"
     return fetchNewest("treffer.json")
       .then(data => {
         pushLinks = data.push_links || {}; dataStand = data.stand || "";
-        setup(data); announce(); showDiag();
+        setup(data); announce(); showDiag(); showPushLost(data);
         if (store.get("ebaykey")) loadEbay().then(renderInbox);
       })
       .catch(e => { if (!all.length) { $("grid").innerHTML = `<div class="err">Daten konnten nicht geladen werden (${esc(e.message)}).</div>`; $("stand").textContent = ""; } });

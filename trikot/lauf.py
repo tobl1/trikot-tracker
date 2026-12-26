@@ -188,10 +188,10 @@ def main():
                 print(f"[POSTAUSGANG p{e.get('prio')}] {e.get('title')}")
             return
         status_store = load_json(speicher.STATUS_FILE, {}, strict=True)
-        n_abos = len(status_store.get("push_abos") or {})
+        before = (len(status_store.get("push_abos") or {}), status_store.get("push_zuletzt"))
         sent, left, dropped, problems = send_outbox(status_store, webpush.private_key())
-        if len(status_store.get("push_abos") or {}) != n_abos:
-            speicher.save_json(speicher.STATUS_FILE, status_store)   # erloschene Abos ausgetragen
+        if (len(status_store.get("push_abos") or {}), status_store.get("push_zuletzt")) != before:
+            speicher.save_json(speicher.STATUS_FILE, status_store)   # erloschene Abos ausgetragen, Versandzeit gemerkt
         print(f"Postausgang: {sent} verschickt, {left} offen, {dropped} verworfen (älter als {OUTBOX_MAX_HOURS} Std.)")
         problems += ([("App-Push", f"{left} Push(es) nicht zugestellt, der nächste Run versucht es erneut")] if left else []) + \
                     ([("App-Push", f"{dropped} Push(es) verworfen, älter als {OUTBOX_MAX_HOURS} Std.")] if dropped else [])

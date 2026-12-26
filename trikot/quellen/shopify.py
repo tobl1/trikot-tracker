@@ -3,7 +3,7 @@
 import datetime as dt
 import re
 
-from ..basis import ANY_SIZE_RX, RADAR_LIMIT, SHOPIFY_PAGE_CAP, SIZE_RX, any_rx, hit, norm, now
+from ..basis import ANY_SIZE_RX, RADAR_BULK_PAGES, RADAR_LIMIT, SHOPIFY_PAGE_CAP, SIZE_RX, any_rx, hit, norm, now
 from .gemeinsam import item, page_failed
 
 _SIZES = r"(?:xxs|xs|s|m|l|xl|xxl|2xl|3xl|xxxl|x-large|xx-large)"
@@ -132,6 +132,25 @@ def shopify_newest(http, shop, base, currency="", since=None, limit=RADAR_LIMIT,
             except ValueError:
                 pass
         if len(prods) < limit or since is None or oldest is None or oldest <= since:
+            return items, n
+    # Auch die letzte kleine Seite war komplett neu: großer Schwung (Casual Football Shirts stellt oft 600 Artikel auf
+    # einmal ein, am 19.12.2026 kamen 13 Treffer deshalb erst 12 Std. später). Dann mit großen Seiten bis zur letzten Prüfung
+    known = {it["url"] for it in items}
+    for page in range(1, RADAR_BULK_PAGES + 1):
+        data = http.get(f"{base}/products.json", {"limit": 250, "page": page})
+        prods = (data or {}).get("products") or []
+        n = max(n, (page - 1) * 250 + len(prods))
+        old = False
+        for p in prods:
+            it = shopify_to_item(shop, base, p, currency=currency)
+            if it and it["url"] not in known:
+                known.add(it["url"])
+                items.append(it)
+            try:
+                old = old or dt.datetime.fromisoformat(str(p.get("published_at") or p.get("created_at"))) <= since
+            except ValueError:
+                pass
+        if old or len(prods) < 250:
             break
     return items, n
 

@@ -112,9 +112,10 @@ def run_shop(shop, mode, matcher, platforms, currencies):
                 stamps = []
                 items, n = shopify_full(http, name, base, currency=cur, stamps=stamps)
                 status["rhythmus"] = rhythm(stamps)
-                if n == 0 and not http.limited:   # manche Shops sperren products.json: erst Collection, dann Suche
+                closed = n == 0 and http.codes.get(401)   # Passwortseite: alles ist zu, Suche wären ca. 90 Abrufe (20 Min.) umsonst
+                if n == 0 and not http.limited and not closed:   # manche Shops sperren products.json: erst Collection, dann Suche
                     items, n = shopify_full(http, name, base, "/collections/all/products.json", cur)
-                if n == 0 and not http.limited:
+                if n == 0 and not http.limited and not closed:
                     items, n = shopify_search(http, name, base, matcher.queries(), matcher, cur)
                     status["info"] = "nur Suche (products.json gesperrt)"
                 elif n >= SHOPIFY_PAGE_CAP * 250 and not http.limited:
@@ -158,7 +159,9 @@ def run_shop(shop, mode, matcher, platforms, currencies):
             elif status["produkte"] == 0 and blocked_text(http):
                 status["fehler"] = blocked_text(http)
             elif status["produkte"] == 0 and mode == "full":
-                status["fehler"] = "keine Produkte erhalten" + (f" ({codes_text(http)})" if http.codes else "")
+                status["fehler"] = "keine Produkte erhalten" + (
+                    f" ({codes_text(http)})" if http.codes and not getattr(http, "nojson", 0) else
+                    f" ({http.nojson}x Webseite statt Daten, vermutlich Bot-Prüfung für Server)" if getattr(http, "nojson", 0) else "")
         if http.codes and not status["fehler"]:
             status["info"] = "; ".join(x for x in (status.get("info"), codes_text(http)) if x)
         status["sekunden"] = round(time.time() - t0, 1)

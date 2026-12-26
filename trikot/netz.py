@@ -43,6 +43,7 @@ class Http:
         self.count = 0
         self.limited = 0     # Anfragen, die trotz Wiederholung gedrosselt blieben (429)
         self.codes = Counter()   # andere Antworten als 200 (z. B. 403 = gesperrt, 404), für ehrliche Quellenwerte
+        self.nojson = 0      # Antwort 200, aber kein JSON: oft eine Prüfseite gegen Bots statt der Daten
         self.last_status = None  # Status der letzten Antwort von get() ("Verbindung" bei Netzfehler)
         self.abgebrochen = None  # Blättern brach mit Fehler ab (Status), der Rest des Katalogs fehlt
 
@@ -120,6 +121,7 @@ class Http:
                 try:
                     return r.json()
                 except ValueError:
+                    self.nojson += 1
                     return None
             return r.text if r.status_code == 200 else None
         return None

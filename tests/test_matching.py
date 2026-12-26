@@ -145,6 +145,7 @@ CASES = [
     ("2013-14 Bayern Munich Home Shirt Thiago #6 (XL) Repro Flock", {"Thiago"}),
     ("Maillot Barcelone 2012-2013 HOME 11 THIAGO flocage reproduction récente XL", {"Thiago", "Barça 2008-2013"}),
     ("2013-14 Bayern Munich Home Shirt Ribery #7 (XL) Repro Flock", set()),
+    ("Galatasaray - 2005 - Vintage - Jubiläum - XL - adidas - F. Ribery #28", set()),   # Meldung #163
     ("2015-16 Bayern Munich Thiago #6 Reissue (XL)", set()),
     ("1998/99 FC Barcelona Home Name Set Thiago #11 (Repro)", set()),
 ]
