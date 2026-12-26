@@ -1,6 +1,6 @@
 # Trikot-Tracker
 
-Stand: 26.12.2026 09:08 Uhr (drop), 362 aktuelle Treffer in XL/XXL
+Stand: 26.12.2026 09:38 Uhr (drop), 361 aktuelle Treffer in XL/XXL
 
 ## Thiago (4)
 
@@ -353,12 +353,11 @@ Stand: 26.12.2026 09:08 Uhr (drop), 362 aktuelle Treffer in XL/XXL
 | [Rodri Manchester City 24/25 - XXL](https://secondfootballshirts.dk/products/071685) | XXL | 9/10 | 934.15 DKK | Secondfootballshirts | 27.11. |
 | [Manchester City 2019-2020 HOME 16 RODRI (XL)](https://www.footballshirtvintage.fr/products/maillot-manchester-city-2019-2020-home-16-rodri-xl-26049) | XL | Very Good | 100.45 EUR | footballshirtvintage.fr | 02.11. |
 
-## Torres (Fernando) (18)
+## Torres (Fernando) (17)
 
 | Trikot | Größe | Zustand | Preis | Shop | seit |
 |---|---|---|---|---|---|
 | [2008/9 Liverpool Torres #9 Home Shirt (XL) Adidas](https://first11shirts.com/products/2008-9-liverpool-torres-9-home-shirt-xl-adidas-1) | XL |  | 144.99 EUR | First 11 Shirts | 23.12. |
-| [Atletico Madrid 2001/2002 Away Shirt (#9 Torres) (XL)](https://thekitman97.com/products/atletico-madrid-2001-2002-away-shirt-9-torres-xl) | XL |  | 129.95 EUR | The Kitman 97 | 18.12. |
 | [2006/08 Liverpool Home Football Shirt (2XL) Adidas #9 Torres](https://casualfootballshirts.co.uk/products/2006-08-liverpool-home-football-shirt-2xl-adidas-9-torres) | XXL | Excellent | 125.00 GBP | Casual Football Shirts | 15.12. |
 | [2006/08 Liverpool Home Football Shirt (2XL) Adidas #9 Torres](https://footballfinery.co.uk/products/2006-08-liverpool-home-football-shirt-2xl-adidas-9-torres-ff308029) | XXL | Excellent | 152.95 EUR | Football Finery | 11.12. |
 | [LIVERPOOL 2008/09 - TORRES #9 - HOME JERSEY](https://onemoretimeshop.it/products/liverpool-2008-09-torres-9-home-jersey) | XL |  | 149.00 EUR | One More Time | 23.11. |
