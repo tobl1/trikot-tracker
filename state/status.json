@@ -2017,12 +2017,6 @@
  },
  "laeufe": [
   {
-   "modus": "drop",
-   "neu": 0,
-   "still": 0,
-   "zeit": "2026-12-17T21:50:53.156131+00:00"
-  },
-  {
    "modus": "radar",
    "neu": 0,
    "still": 0,
@@ -4415,15 +4409,21 @@
    "neu": 0,
    "still": 0,
    "zeit": "2026-12-26T08:38:40.708932+00:00"
+  },
+  {
+   "modus": "priority",
+   "neu": 0,
+   "still": 0,
+   "zeit": "2026-12-26T08:48:18.717720+00:00"
   }
  ],
  "last_full": "2026-12-26T05:55:27.062137+00:00",
  "last_run": {
-  "mode": "drop",
-  "time": "2026-12-26T08:38:40.708932+00:00"
+  "mode": "priority",
+  "time": "2026-12-26T08:48:18.717720+00:00"
  },
  "netzfehler": [
-  "RB-Jerseys"
+  "Classic-Shirts"
  ],
  "platforms": {
   "https://1kloppshop.com": "shopify",
