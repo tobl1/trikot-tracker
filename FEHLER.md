@@ -1,9 +1,10 @@
 # Fehler-Log
 
-Probleme der letzten 30 Tage, zusammengefasst. Stand 02.01. 10:08 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
+Probleme der letzten 30 Tage, zusammengefasst. Stand 02.01. 10:39 Uhr. Wird bei jedem Run aktualisiert und von Claude bei jeder neuen Anfrage gelesen.
 
 | zuletzt | seit | Anzahl | Quelle | Meldung | Runs |
 |---|---|---|---|---|---|
+| 02.01. 10:39 | 17.10. 10:38 | 5 | Nostalgic Football Shirts | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 02.01. 06:46 | 05.10. 06:46 | 92 | Football Legends Kits | gesperrt (HTTP 403), blockt vermutlich Server-Adressen | full |
 | 02.01. 06:46 | 30.12. 06:46 | 4 | SG Vintage Jerseys | keine Produkte erhalten | full |
 | 02.01. 06:46 | 10.11. 06:45 | 56 | Seitenprüfung | www.classicfootballcollectibles.com: 1 Seite(n) nicht prüfbar (403 ×1) | full |
@@ -59,7 +60,6 @@ Probleme der letzten 30 Tage, zusammengefasst. Stand 02.01. 10:08 Uhr. Wird bei 
 | 14.12. 21:48 | 10.12. 15:49 | 5 | Seitenprüfung | classic-shirts.com: 1 Seite(n) nicht prüfbar (Verbindung ×1) | priority, full |
 | 13.12. 06:34 | 06.12. 06:35 | 8 | Seitenprüfung | www.topbinzfootballshirts.co.uk: 25 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×22, 403 ×3) | full |
 | 12.12. 16:39 | 04.10. 16:04 | 20 | RB-Jerseys | ConnectionError: HTTPSConnectionPool(host='www.rb-jerseys.com', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?p | priority, drop |
-| 12.12. 10:39 | 17.10. 10:38 | 4 | Nostalgic Football Shirts | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | drop |
 | 12.12. 09:48 | 12.12. 09:48 | 1 | Seitenprüfung | classic-shirts.com: 18 Seite(n) nicht prüfbar (übersprungen (Shop nicht erreichbar) ×15, Verbindung ×3) | priority |
 | 12.12. 06:34 | 12.12. 06:34 | 1 | The 12th Man Retro | Bestandseinbruch: 632 statt 1272 Produkte (2. Gesamt-Run in Folge), Abruffehler? | full |
 | 11.12. 14:09 | 05.10. 06:46 | 17 | Kick It Vintage | geschlossen (Passwortseite, HTTP 401), z. B. vor einem Drop | full, drop, priority |
