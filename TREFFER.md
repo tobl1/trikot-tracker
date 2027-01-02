@@ -1,6 +1,6 @@
 # Trikot-Tracker
 
-Stand: 02.01.2027 09:47 Uhr (priority), 364 aktuelle Treffer in XL/XXL
+Stand: 02.01.2027 10:08 Uhr (drop), 364 aktuelle Treffer in XL/XXL
 
 ## Thiago (3)
 
